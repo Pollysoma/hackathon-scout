@@ -1,4 +1,4 @@
-# 🩺 Hackathon Scout — 2026-09-02
+# 🩺 Hackathon Scout — 2026-09-03
 
 **7 new event(s) found.**
 
@@ -20,5 +20,5 @@
 • Digital Health Hackathon 2026 - IEEE Malta Section
   https://ieeemalta.org/2026/08/17/digital-health-hackathon-2026
 
-• Health x AI Hackathon | Adeline Summer Sprint 2026
-  https://adeline.co.uk/hackathon
+• Digi-Hackathon Mobile Health — Digital health hackathon | Euromed ...
+  https://euromedinnovation.center/en/programs/digi-hackathon
