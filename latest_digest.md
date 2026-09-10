@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-09-09
+# 🩺 Hackathon Scout — 2026-09-10
 
-**8 new event(s) found.**
+**9 new event(s) found.**
 
 • Xathon 2026
   https://allhackathons.com/hackathon/xathon-2026
@@ -10,6 +10,9 @@
 
 • Upcoming Health & Biotech Hackathons 2026 | Hackathon Radar
   https://hackathonradar.com/discover/c/health/2026
+
+• Health-a-thon 2026 | Hackathon Challenge | AI solutions for Healthcare
+  https://koitafoundation.org/health-a-thon
 
 • Health Hackathon 2026 | Cornell Hackathons
   https://hackathon.cornell.edu/courses/health-hackathon-2026
