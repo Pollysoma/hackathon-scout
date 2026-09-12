@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-09-11
+# 🩺 Hackathon Scout — 2026-09-12
 
-**8 new event(s) found.**
+**7 new event(s) found.**
 
 • Xathon 2026
   https://allhackathons.com/hackathon/xathon-2026
@@ -11,17 +11,14 @@
 • Upcoming Health & Biotech Hackathons 2026 | Hackathon Radar
   https://hackathonradar.com/discover/c/health/2026
 
-• Health Hackathon 2026 | Cornell Hackathons
-  https://hackathon.cornell.edu/courses/health-hackathon-2026
-
-• Health & Biotech Hackathons in Europe 2026 | Hackathon Radar
-  https://hackathonradar.com/discover/europe/health
+• Healthcare Hackathon Berlin 2026 - Programm
+  https://healthcare-hackathon.de/rueckblick-2026
 
 • Digital Health Hackathon 2026 - IEEE Malta Section
   https://ieeemalta.org/2026/08/17/digital-health-hackathon-2026
 
-• Health x AI Hackathon | Adeline Summer Sprint 2026
-  https://adeline.co.uk/hackathon
+• Life Sciences & Biotechnology Hackathons in Europe 2026 / 2027 ...
+  https://hackathonhub.eu/hackathons/life-sciences
 
-• Digi-Hackathon Mobile Health — Digital health hackathon | Euromed ...
-  https://euromedinnovation.center/en/programs/digi-hackathon
+• EUTOPIA_HEALTH Hackathon 2026 in Lisbon
+  https://eutopia.ubbcluj.ro/en/eutopia_health-hackathon-2026-in-lisbon
