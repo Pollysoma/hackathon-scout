@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-09-15
+# 🩺 Hackathon Scout — 2026-09-16
 
-**8 new event(s) found.**
+**7 new event(s) found.**
 
 • Xathon 2026
   https://allhackathons.com/hackathon/xathon-2026
@@ -13,9 +13,6 @@
 
 • Health-a-thon 2026 | Hackathon Challenge | AI solutions for Healthcare
   https://koitafoundation.org/health-a-thon
-
-• Top Health Hackathons for Improved Lives 2026
-  https://us.allhackathons.com/themes/health
 
 • Digital Health Hackathon 2026 - IEEE Malta Section
   https://ieeemalta.org/2026/08/17/digital-health-hackathon-2026
