@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-09-27
+# 🩺 Hackathon Scout — 2026-11-12
 
 **1 new event(s) found.**
 
-• Xathon 2026 - Hackathon Weekend
-  https://allhackathons.com/hackathon/xathon-2026
+• Fountain Hackathon 2026
+  https://allhackathons.com/hackathon/fountain-hackathon-2026
