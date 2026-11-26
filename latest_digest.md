@@ -1,4 +1,4 @@
-# 🩺 Hackathon Scout — 2026-11-25
+# 🩺 Hackathon Scout — 2026-11-26
 
 **1 new event(s) found.**
 
