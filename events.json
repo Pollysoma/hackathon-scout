@@ -4,7 +4,7 @@
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
    "id": "1553ac99672c5669",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "Aclimakathon",
@@ -46,7 +46,7 @@
    "end": "2026-11-29",
    "first_seen": "2026-11-12",
    "id": "29a0fbe910bc8303",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2026-11-26",
    "title": "Fountain Hackathon 2026",
@@ -108,16 +108,6 @@
    "title": "Health Hackathon 2026 | Cornell Hackathons",
    "url": "https://hackathon.cornell.edu/courses/health-hackathon-2026"
   },
-  "5498eb93491c9b90": {
-   "end": "2026-08-02",
-   "first_seen": "2026-09-01",
-   "id": "5498eb93491c9b90",
-   "last_seen": "2026-11-30",
-   "source": "AllHackathons (health theme)",
-   "start": "2026-07-26",
-   "title": "Hack for Humanity | Summer 2026",
-   "url": "https://allhackathons.com/hackathon/hack-for-humanity-summer-2026"
-  },
   "759244ec3b906e8b": {
    "first_seen": "2026-09-01",
    "id": "759244ec3b906e8b",
@@ -130,7 +120,7 @@
    "end": "2026-08-26",
    "first_seen": "2026-09-01",
    "id": "7a25dd54d144231c",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2026-08-16",
    "title": "Batam Singapore Hackathon 2026",
@@ -180,7 +170,7 @@
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
    "id": "a549939a07d0cba3",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-26",
    "title": "Xathon 2026 - Hackathon Weekend",
@@ -196,16 +186,6 @@
    "title": "Nov 26 Hackathon Healthcare Hackathon Bayern - Hacken bis der Arzt kommt! location_on Bayern , Erlangen calendar_today Do, 26. Nov",
    "url": "https://bayern-innovativ.de/events-termine/gesundheit/detail/events-termine/healthcare-hackathon-bayern-hacken-bis-der-arzt-kommt-november2026"
   },
-  "b42e164ba1df14e3": {
-   "end": "2026-08-02",
-   "first_seen": "2026-09-01",
-   "id": "b42e164ba1df14e3",
-   "last_seen": "2026-11-30",
-   "source": "AllHackathons (health theme)",
-   "start": "2026-07-31",
-   "title": "STEMist Hacks IV",
-   "url": "https://allhackathons.com/hackathon/stemist-hacks-iv"
-  },
   "b432006c24a75dd3": {
    "first_seen": "2026-09-09",
    "id": "b432006c24a75dd3",
@@ -218,7 +198,7 @@
    "end": "2026-09-25",
    "first_seen": "2026-09-01",
    "id": "c723c1cacd524e7c",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "herHACK",
@@ -236,22 +216,12 @@
    "end": "2027-03-14",
    "first_seen": "2026-11-29",
    "id": "dbb68fab8666b55d",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "source": "AllHackathons (health theme)",
    "start": "2027-03-13",
    "title": "SPIP Hack 2027: City of Tomorrow",
    "url": "https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow"
-  },
-  "e0db795868ca44f7": {
-   "end": "2026-08-02",
-   "first_seen": "2026-09-01",
-   "id": "e0db795868ca44f7",
-   "last_seen": "2026-11-30",
-   "source": "AllHackathons (health theme)",
-   "start": "2026-08-02",
-   "title": "MarinHacks",
-   "url": "https://allhackathons.com/hackathon/marinhacks"
   }
  },
- "generated": "2026-11-30T23:59:01+00:00"
+ "generated": "2026-12-02T08:40:16+00:00"
 }
