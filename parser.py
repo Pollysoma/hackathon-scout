@@ -110,10 +110,16 @@ def parse_date_range(text: str, default_year: int | None = None):
             lm = rm
         if rm is None and lm is not None:
             rm = lm
-        if ly is None and ry is not None:      # "March 5 - 7, 2026"
+        # Use the explicit year from one side for the other side ("Jan 21 - 22,
+        # 2027"). Keyed on had_explicit_year, not on None: _parse_single fills
+        # a missing year with default_year, which previously gave
+        # "Jan 21 - 22, 2027" -> 2026-01-21 .. 2027-01-22.
+        if r_year and not l_year:              # "March 5 - 7, 2026"
             ly = ry - 1 if (lm and rm and lm > rm) else ry
-        if ry is None and ly is not None:      # "Nov 30, 2025 - Jan 15" (rare)
+            l_year = True
+        if l_year and not r_year:              # "Nov 30, 2025 - Jan 15" (rare)
             ry = ly + 1 if (lm and rm and rm < lm) else ly
+            r_year = True
 
     year_guess = default_year or dt.date.today().year
     start = _mkdate(ly or year_guess, lm, ld) if (lm and ld) else None

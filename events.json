@@ -3,225 +3,257 @@
   "1553ac99672c5669": {
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "1553ac99672c5669",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "Aclimakathon",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/aclimakathon-3"
   },
   "166bef9c86fd91a5": {
    "first_seen": "2026-09-02",
+   "format": "",
    "id": "166bef9c86fd91a5",
    "last_seen": "2026-09-17",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "Digital Health Hackathon 2026 - IEEE Malta Section",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://ieeemalta.org/2026/08/17/digital-health-hackathon-2026"
-  },
-  "1dfa3ba4b4afa023": {
-   "first_seen": "2026-09-12",
-   "id": "1dfa3ba4b4afa023",
-   "last_seen": "2026-09-13",
-   "source": "Web sweep: digital health hackathon 2026 Europe",
-   "title": "Life Sciences & Biotechnology Hackathons in Europe 2026 / 2027 ...",
-   "url": "https://hackathonhub.eu/hackathons/life-sciences"
-  },
-  "1f1eedb2aae79f8d": {
-   "first_seen": "2026-09-06",
-   "id": "1f1eedb2aae79f8d",
-   "last_seen": "2026-09-17",
-   "source": "Web sweep: healthcare hackathon 2026",
-   "title": "Top Health Hackathons for Improved Lives 2026",
-   "url": "https://us.allhackathons.com/themes/health"
   },
   "274455bc8bb282b6": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "274455bc8bb282b6",
    "last_seen": "2026-09-17",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "Health x AI Hackathon | Adeline Summer Sprint 2026",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://adeline.co.uk/hackathon"
   },
   "29a0fbe910bc8303": {
    "end": "2026-11-29",
    "first_seen": "2026-11-12",
+   "format": "",
    "id": "29a0fbe910bc8303",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2026-11-26",
    "title": "Fountain Hackathon 2026",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/fountain-hackathon-2026"
   },
   "31fd2755946320d8": {
    "first_seen": "2026-09-02",
+   "format": "",
    "id": "31fd2755946320d8",
    "last_seen": "2026-09-16",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Cornell University Health Tech Hackathon",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://hackathon.cornell.edu/health"
   },
   "33f0d98fa24addd2": {
    "first_seen": "2026-09-05",
+   "format": "",
    "id": "33f0d98fa24addd2",
    "last_seen": "2026-09-05",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "HSIL Hackathon 2026 Building High-Value Health Systems: Leveraging AI ...",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://hsph.harvard.edu/research/india-center/events/hsil-hackathon-2026-building-high-value-health-systems-leveraging-ai"
   },
   "39cf9511c1bb0a41": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "39cf9511c1bb0a41",
    "last_seen": "2026-09-07",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Yale Healthcare Hackathon | Yale Ventures",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://ventures.yale.edu/community/yale-healthcare-hackathon"
   },
   "3b88269a4853bf03": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "3b88269a4853bf03",
    "last_seen": "2026-09-17",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "Digi-Hackathon Mobile Health — Digital health hackathon | Euromed ...",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://euromedinnovation.center/en/programs/digi-hackathon"
   },
   "45634c3afac94496": {
    "first_seen": "2026-09-12",
+   "format": "",
    "id": "45634c3afac94496",
    "last_seen": "2026-09-12",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Healthcare Hackathon Berlin 2026 - Programm",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://healthcare-hackathon.de/rueckblick-2026"
   },
   "4ac63563959df38f": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "4ac63563959df38f",
    "last_seen": "2026-09-17",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "EUTOPIA_HEALTH Hackathon",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://eutopia-university.eu/opportunities/eutopia_health-hackathon"
   },
   "4f388ada94957614": {
    "first_seen": "2026-09-02",
+   "format": "",
    "id": "4f388ada94957614",
    "last_seen": "2026-09-11",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Health Hackathon 2026 | Cornell Hackathons",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://hackathon.cornell.edu/courses/health-hackathon-2026"
-  },
-  "759244ec3b906e8b": {
-   "first_seen": "2026-09-01",
-   "id": "759244ec3b906e8b",
-   "last_seen": "2026-09-17",
-   "source": "Web sweep: healthcare hackathon 2026",
-   "title": "Upcoming Health & Biotech Hackathons 2026 | Hackathon Radar",
-   "url": "https://hackathonradar.com/discover/c/health/2026"
   },
   "7a25dd54d144231c": {
    "end": "2026-08-26",
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "7a25dd54d144231c",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2026-08-16",
    "title": "Batam Singapore Hackathon 2026",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/batam-singapore-hackathon-2026"
   },
   "800277b29f2cc59b": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "800277b29f2cc59b",
    "last_seen": "2026-09-17",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "HSIL Hackathon 2026 - Building High-Value Health Systems: Leveraging AI ...",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2026-building-high-value-health-systems-leveraging-ai"
   },
   "880fc58ee4b98cec": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "880fc58ee4b98cec",
    "last_seen": "2026-09-17",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "Hackathon - European Society of Cardiology",
+   "topics": [
+    "Clinical & medical AI"
+   ],
    "url": "https://escardio.org/events/congresses/digital-ai-summit/hackathon"
   },
   "88dfb21c17db4665": {
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "88dfb21c17db4665",
    "last_seen": "2026-09-16",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Healthcare Hackathon 2026 - Digital Health Events",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://digital-health-events.de/events/healthcare-hackathon-2026"
-  },
-  "93715eb80162698d": {
-   "first_seen": "2026-09-01",
-   "id": "93715eb80162698d",
-   "last_seen": "2026-09-17",
-   "source": "Web sweep: healthcare hackathon 2026",
-   "title": "Top Health Hackathons for Better Lives 2026",
-   "url": "https://allhackathons.com/themes/health"
-  },
-  "a4457319cf5f9a3f": {
-   "first_seen": "2026-09-02",
-   "id": "a4457319cf5f9a3f",
-   "last_seen": "2026-09-11",
-   "source": "Web sweep: digital health hackathon 2026 Europe",
-   "title": "Health & Biotech Hackathons in Europe 2026 | Hackathon Radar",
-   "url": "https://hackathonradar.com/discover/europe/health"
   },
   "a549939a07d0cba3": {
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "a549939a07d0cba3",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-26",
    "title": "Xathon 2026 - Hackathon Weekend",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/xathon-2026"
   },
   "a88146b5abc81383": {
    "end": "2026-11-26",
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "a88146b5abc81383",
    "last_seen": "2026-11-28",
    "source": "digital-health-events.de (Germany)",
    "start": "2026-11-26",
    "title": "Nov 26 Hackathon Healthcare Hackathon Bayern - Hacken bis der Arzt kommt! location_on Bayern , Erlangen calendar_today Do, 26. Nov",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://bayern-innovativ.de/events-termine/gesundheit/detail/events-termine/healthcare-hackathon-bayern-hacken-bis-der-arzt-kommt-november2026"
   },
   "b432006c24a75dd3": {
    "first_seen": "2026-09-09",
+   "format": "",
    "id": "b432006c24a75dd3",
    "last_seen": "2026-09-16",
    "source": "Web sweep: digital health hackathon 2026 Europe",
    "title": "EUTOPIA_HEALTH Hackathon 2026 in Lisbon",
+   "topics": [
+    "Health (general)"
+   ],
    "url": "https://eutopia.ubbcluj.ro/en/eutopia_health-hackathon-2026-in-lisbon"
   },
   "c723c1cacd524e7c": {
    "end": "2026-09-25",
    "first_seen": "2026-09-01",
+   "format": "",
    "id": "c723c1cacd524e7c",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "herHACK",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/herhack"
   },
   "cd34f640bffdd689": {
    "first_seen": "2026-09-04",
+   "format": "",
    "id": "cd34f640bffdd689",
    "last_seen": "2026-09-17",
    "source": "Web sweep: healthcare hackathon 2026",
    "title": "Health-a-thon 2026 | Hackathon Challenge | AI solutions for Healthcare",
+   "topics": [
+    "Digital health & health IT"
+   ],
    "url": "https://koitafoundation.org/health-a-thon"
   },
   "dbb68fab8666b55d": {
    "end": "2027-03-14",
    "first_seen": "2026-11-29",
+   "format": "",
    "id": "dbb68fab8666b55d",
    "last_seen": "2026-12-13",
    "source": "AllHackathons (health theme)",
    "start": "2027-03-13",
    "title": "SPIP Hack 2027: City of Tomorrow",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow"
   }
  },
- "generated": "2026-12-13T02:40:39+00:00"
+ "generated": "2026-12-13T21:30:56+00:00"
 }

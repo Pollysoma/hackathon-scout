@@ -127,7 +127,7 @@ exclude_keywords: []
 
 # Words that mark something as an *event* (used for the web sweep and
 # any listing page with must_contain: EVENT_WORDS-style filtering).
-event_words: [hackathon, hackaton, datathon, makeathon, hacks, hacking, "hack:"]
+event_words: [hackathon, hackaton, datathon, makeathon, codeathon, hackweek, hack week, cofest, hacks, hacking, "hack:"]
 
 # ------------------------------------------------------------
 # Source 1: Devpost (JSON API) — one query per term below
@@ -191,7 +191,40 @@ web_queries:
   - "site:lu.ma health OR biotech hackathon"
   - {q: "site:hackathon-base.org health OR medical OR bio", loose: true}
 
+  # --- next year's editions (from autumn on, most announcements are for
+  #     next year — without these the sweep keeps finding this year's) ---
+  - "healthcare hackathon {next_year}"
+  - "digital health hackathon {next_year} Europe"
+  - "bioinformatics hackathon {next_year}"
+  - "biotech hackathon {next_year}"
+
+  # --- bioinformatics / life-science niches ---
+  - "genomics hackathon {year}"
+  - "single-cell OR omics hackathon {year}"
+  - "bioinformatics codeathon {year}"
+  - "BioHackathon {year}"
+  - {q: "site:biohackathon-europe.org {year}", loose: true, trusted: true}
+  - {q: "ELIXIR hackathon OR BioHackathon {year}", loose: true}
+  - "protein design hackathon {year}"
+  - "drug discovery hackathon {year}"
+
+  # --- clinical / medtech niches ---
+  - "medtech hackathon {year}"
+  - "clinical AI hackathon {year}"
+  - "health datathon {year}"
+  - "neurotech hackathon {year}"
+  - "longevity hackathon {year}"
+  - "Gesundheit Hackathon {year}"
+
+  # --- more event platforms ---
+  - "site:luma.com health OR biotech OR bio hackathon"
+  - "site:eventbrite.de hackathon gesundheit OR medizin OR health"
+  - "site:eventbrite.co.uk health OR medical hackathon"
+  - "site:taikai.network health OR bio hackathon"
+  - "site:devpost.com health OR medical OR bio hackathon {year}"
+
   # --- curated organizers (all-health domains -> trusted) ---
+  - {q: "Hacking Health hackathon {year} OR {next_year}", loose: true}
   - {q: "site:hackingmedicine.mit.edu {year}", loose: true, trusted: true}
   - {q: "site:eithealth.eu hackathon OR bootcamp OR challenge {year}", loose: true, trusted: true}
 
@@ -229,3 +262,152 @@ remind_days_before_start: []
 # ended more than N days ago (undated entries: last sighting).
 # ------------------------------------------------------------
 prune_days: 120
+
+# ------------------------------------------------------------
+# Listicles & aggregator pages ("Top 10 health hackathons 2026",
+# ".../themes/health") are NOT events: they have no single date or
+# place and clutter the catalog. Titles matching any of these regexes
+# (case-insensitive) or URLs matching listing_url_patterns are dropped.
+# ------------------------------------------------------------
+listing_title_patterns:
+  - '\btop\b.*\bhackathons\b'
+  - '\bbest\b.*\bhackathons\b'
+  - '\bupcoming\b.*\bhackathons\b'
+  - '\bhackathons\s+(in|for|to|near|around|of)\b'
+  - '\bhackathons?\s+(list|calendar|directory|guide)\b'
+  - '\blist of\b'
+  - '\ball hackathons\b'
+listing_url_patterns:
+  - '/themes?/'
+  - '/tags?/'
+  - '/categor(y|ies)/'
+  - 'hackathonhub\.eu/hackathons/'
+  - '/hackathons/?$'
+  - '/events/?$'
+
+# ------------------------------------------------------------
+# Event-page enrichment: open each event's own page and read its
+# schema.org Event data (dates, city, country, online/in person,
+# organizer, description). Pages are re-checked at most every
+# page_recheck_days, and at most page_enrich_max pages per run.
+# ------------------------------------------------------------
+page_enrich: true
+page_enrich_max: 60
+page_recheck_days: 14
+
+# ------------------------------------------------------------
+# Topics — every event gets tagged with each topic whose patterns
+# match its title / themes / description. Powers the filters on the
+# website and the Topics column in Notion. Patterns are regexes
+# (case-insensitive); a plain word works as a prefix match, e.g.
+# "genom" matches genome, genomics.
+# ------------------------------------------------------------
+topics:
+  Bioinformatics & genomics:
+    - '\bbioinformatic'
+    - '\bgenom'
+    - '\b\w*omics\b'
+    - '\bsingle[- ]cell'
+    - '\bsequencing'
+    - '\bbiohackathon'
+    - '\bcomputational biolog'
+    - '\bcomp ?bio\b'
+    - '\bsystems biolog'
+    - '\bcrispr'
+    - '\b(dna|rna)\b'
+    - '\belixir\b'
+    - '\bcodeathon'
+  Drug discovery & pharma:
+    - '\bpharma'
+    - '\bdrug'
+    - '\bmedicinal chem'
+    - '\bcheminformatic'
+    - '\bsmall molecule'
+    - '\bmolecul'
+    - '\bdocking\b'
+    - '\btherapeutic'
+    - '\badmet\b'
+  Protein & structural biology:
+    - '\bprotein'
+    - '\balphafold'
+    - '\bantibod'
+    - '\benzyme'
+    - '\bbinder design'
+    - '\bstructural biolog'
+  Medical imaging:
+    - '\bimaging'
+    - '\bradiolog'
+    - '\bmri\b'
+    - '\bx-?ray'
+    - '\bpatholog'
+    - '\bsegmentation'
+    - '\bmicroscop'
+    - '\bdicom'
+    - 'grand-challenge'
+  Digital health & health IT:
+    - '\bdigital health'
+    - '\bhealth ?tech'
+    - '\be-?health'
+    - '\btelemedi'
+    - '\bfhir\b'
+    - '\bhospital'
+    - '\bpatient'
+    - '\bmental health'
+    - '\bhealth ?care'
+    - '\bgesundheit'
+    - '\bpflege'
+  Clinical & medical AI:
+    - '\bclinical'
+    - '\bmedical ai'
+    - '\bclinical ai'
+    - '\bdiagnos'
+    - '\boncolog'
+    - '\bcancer'
+    - '\bcardio'
+  MedTech & devices:
+    - '\bmed-?tech'
+    - '\bmedical device'
+    - '\bwearable'
+    - '\bsurg(ery|ical)'
+    - '\bbiomedical engineering'
+    - '\bmakeathon'
+  Neuroscience:
+    - '\bneuro'
+    - '\bbrain'
+    - '\beeg\b'
+  Public & global health:
+    - '\bpublic health'
+    - '\bglobal health'
+    - '\bepidemi'
+    - '\bvaccin'
+    - '\bpandemic'
+    - '\bone health'
+  Biotech & synthetic biology:
+    - '\bbiotech'
+    - '\bsynthetic biolog'
+    - '\bsynbio'
+    - '\bbioengineering'
+    - '\bigem\b'
+    - '\bbiohack'
+    - '\blife ?science'
+  Longevity & aging:
+    - '\blongevity'
+    - '\bag(e)?ing\b'
+    - '\bhealthspan'
+
+# Events matching no topic above but some health keyword get this label.
+# Events matching nothing at all are left off the website.
+general_topic: "Health (general)"
+
+# ------------------------------------------------------------
+# Public website (built by build_site.py into docs/, served by
+# GitHub Pages: Settings -> Pages -> Deploy from branch -> main /docs)
+# ------------------------------------------------------------
+site:
+  title: "Health & Bio Hackathons"
+  tagline: "Upcoming hackathons, datathons and challenges in healthcare, bioinformatics, biotech and medtech."
+  # Full URL of the published site (used in the RSS / calendar feeds).
+  base_url: "https://pollysoma.github.io/hackathon-scout/"
+  # Undated events drop off the site when no source has reported them for
+  # this many days (dated events drop off once they're over).
+  undated_stale_days: 30

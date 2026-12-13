@@ -79,7 +79,8 @@ def load_records() -> list[dict]:
 
 def all_text() -> str:
     today = dt.date.today()
-    recs = [r for r in load_records() if event_status(r, today) in ("Upcoming", "Unknown")]
+    recs = [r for r in load_records()
+            if not r.get("hidden") and event_status(r, today) in ("Upcoming", "Unknown")]
     if not recs:
         return ("The catalog is empty so far — send /search to run a scan first "
                 "(the list fills up as scans run).")

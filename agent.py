@@ -47,6 +47,7 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
+import event_page
 import notion_sync
 from parser import (chunks, country_from_location, dates_from_text,
                     find_reg_deadline, parse_date_range)
@@ -118,13 +119,57 @@ def is_bare_root(url: str) -> bool:
         return False
 
 
+LISTING_TITLE_RE = [re.compile(p, re.I) for p in CONFIG.get("listing_title_patterns", []) or []]
+LISTING_URL_RE = [re.compile(p, re.I) for p in CONFIG.get("listing_url_patterns", []) or []]
+TOPICS = {name: [re.compile(p, re.I) for p in pats or []]
+          for name, pats in (CONFIG.get("topics") or {}).items()}
+
+
+def is_listing_page(ev: dict) -> bool:
+    """True for listicles / aggregator category pages ("Top 10 health
+    hackathons 2026", ".../themes/health"): they aren't one event, carry no
+    single date or place, and only clutter the catalog."""
+    title, url = str(ev.get("title") or ""), str(ev.get("url") or "")
+    return (any(r.search(title) for r in LISTING_TITLE_RE)
+            or any(r.search(url) for r in LISTING_URL_RE))
+
+
+GENERAL_TOPIC = CONFIG.get("general_topic", "Health (general)")
+
+
+def tag_topics(ev: dict) -> list[str]:
+    """Topic labels for the website filters / Notion. An event that matches no
+    specific topic but does match a health keyword gets GENERAL_TOPIC; one that
+    matches nothing at all gets [] (and is left off the website: it's most
+    likely an off-topic hit from a loosely themed listing)."""
+    blob = " ".join(str(ev.get(k) or "") for k in
+                    ("title", "themes", "context", "description", "url"))
+    found = [name for name, pats in TOPICS.items() if any(p.search(blob) for p in pats)]
+    if not found and hit(blob, KEYWORDS):
+        found = [GENERAL_TOPIC]
+    return found
+
+
+def guess_format(ev: dict) -> str:
+    if ev.get("format"):
+        return ev["format"]
+    loc = str(ev.get("location") or "").lower()
+    if not loc:
+        return ""
+    online = bool(re.search(r"\b(online|virtual|remote)\b", loc))
+    if online and re.search(r"\b(hybrid|\+|and)\b", loc):
+        return "Hybrid"
+    return "Online" if online else "In person"
+
+
 def hit(text: str, needles: list[str]) -> bool:
     t = text.lower()
     return any(n in t for n in needles)
 
 
 def is_relevant(ev: dict) -> bool:
-    haystack = " ".join(str(ev.get(k, "")) for k in ("title", "themes", "context", "location"))
+    haystack = " ".join(str(ev.get(k, "")) for k in
+                        ("title", "themes", "context", "description", "location"))
     if EXCLUDE and hit(haystack, EXCLUDE):
         return False
     if ev.get("trusted"):  # came from an already topic-filtered source
@@ -161,6 +206,7 @@ def source_devpost() -> list[dict]:
                         "location": (h.get("displayed_location") or {}).get("location", ""),
                         "themes": ", ".join(t.get("name", "") for t in (h.get("themes") or [])),
                         "source": "Devpost",
+                        "api": True,
                     })
             except Exception as e:
                 log(f"devpost[{term} p{page}]: {e}")
@@ -193,6 +239,7 @@ def source_mlh() -> list[dict]:
                     "location": loc.get_text(" ", strip=True) if loc else "",
                     "themes": "",
                     "source": f"MLH {season} season",
+                    "api": True,
                 })
         except Exception as e:
             log(f"mlh[{season}]: {e}")
@@ -212,6 +259,7 @@ def source_grand_challenge() -> list[dict]:
         return []
     out: list[dict] = []
     today = dt.date.today().isoformat()
+    recent = (dt.date.today() - dt.timedelta(days=180)).isoformat()
     url = "https://grand-challenge.org/api/v1/challenges/?limit=100"
     hdrs = {**HEADERS, "Accept": "application/json"}
     try:
@@ -231,6 +279,10 @@ def source_grand_challenge() -> list[dict]:
                     continue
                 if not end and status and ("complet" in status or "closed" in status):
                     continue
+                # No end date = usually a permanent benchmark leaderboard, not
+                # a time-boxed challenge; keep only recently started ones.
+                if not end and (not start or start < recent):
+                    continue
                 link = c.get("url") or (
                     f"https://{c['slug']}.grand-challenge.org/" if c.get("slug") else "")
                 if not link:
@@ -246,6 +298,7 @@ def source_grand_challenge() -> list[dict]:
                     "context": (c.get("description") or "")[:200],
                     "trusted": True,
                     "source": "grand-challenge.org",
+                    "api": True,
                 })
             url = data.get("next")
             if not url:
@@ -296,6 +349,7 @@ def source_kaggle() -> list[dict]:
                     # prunes any tangential search hits.
                     "trusted": True,
                     "source": "Kaggle",
+                    "api": True,
                 })
         except Exception as e:
             log(f"kaggle[{term}]: {e}")
@@ -363,8 +417,64 @@ def source_listing_pages() -> list[dict]:
     return out
 
 
+def _search_brave(q: str, key: str) -> list[tuple[str, str, str]]:
+    """Brave Search API (needs BRAVE_SEARCH_API_KEY; monthly free credit)."""
+    r = requests.get("https://api.search.brave.com/res/v1/web/search",
+                     params={"q": q, "count": 10},
+                     headers={"Accept": "application/json", "X-Subscription-Token": key},
+                     timeout=TIMEOUT)
+    r.raise_for_status()
+    return [(x.get("title") or "", x.get("url") or "",
+             BeautifulSoup(x.get("description") or "", "html.parser").get_text(" "))
+            for x in (r.json().get("web") or {}).get("results", [])]
+
+
+_SNIPPET_DATE = re.compile(r"^\s*[^—·]{0,25}?\b20\d\d\s*[—·]\s*")
+
+
+def _ddg_href(href: str) -> str:
+    if "duckduckgo.com/l/" in href:  # decode DDG redirect links
+        href = (parse_qs(urlparse(href).query).get("uddg") or [""])[0]
+    return href
+
+
+def _search_ddg(q: str) -> list[tuple[str, str, str]]:
+    """DuckDuckGo HTML endpoint, falling back to the 'lite' one. DDG answers
+    bot-looking traffic (e.g. GitHub runners) with an empty anomaly page and
+    HTTP 200, so an empty result is logged loudly instead of passing as
+    'nothing found'."""
+    r = requests.post("https://html.duckduckgo.com/html/",
+                      data={"q": q}, headers=HEADERS, timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    out = []
+    for res in soup.select("div.result")[:10]:
+        a = res.select_one("a.result__a")
+        if a:
+            snip = res.select_one(".result__snippet")
+            out.append((a.get_text(" ", strip=True), _ddg_href(a.get("href", "")),
+                        snip.get_text(" ", strip=True) if snip else ""))
+    if out:
+        return out
+    time.sleep(1.0)
+    r = requests.post("https://lite.duckduckgo.com/lite/",
+                      data={"q": q}, headers=HEADERS, timeout=TIMEOUT)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    out = [(a.get_text(" ", strip=True), _ddg_href(a.get("href", "")), "")
+           for a in soup.select("a.result-link")[:10]]
+    if not out:
+        raise RuntimeError("DuckDuckGo returned no results (likely bot-blocked); "
+                           "set BRAVE_SEARCH_API_KEY for a reliable search backend")
+    return out
+
+
 def source_web_sweep() -> list[dict]:
-    """Keyword sweeps via DuckDuckGo's HTML endpoint (no API key; best-effort).
+    """Keyword web sweeps (best-effort).
+
+    Backend: Brave Search API when BRAVE_SEARCH_API_KEY is set (reliable from
+    GitHub Actions), otherwise DuckDuckGo's HTML pages (no key, but DDG often
+    blocks datacenter IPs — the log says so when it happens).
 
     config web_queries entries are either a plain string or a mapping:
       - "biotech hackathon {year}"                       # normal sweep
@@ -373,12 +483,14 @@ def source_web_sweep() -> list[dict]:
                                                          #   title; trusted: skip
                                                          #   the keyword filter
     site:-restricted sweeps are how we cover JS-rendered / API-less pages
-    (Eventbrite, lu.ma, hackathon-base.org, MIT Hacking Medicine, EIT Health)
+    (Eventbrite, Luma, hackathon-base.org, MIT Hacking Medicine, EIT Health)
     and corporate programs that avoid the word "hackathon" (G4A, BIOME, Roche).
     The Claude relevance filter prunes whatever noise slips through.
     """
     out: list[dict] = []
     year = dt.date.today().year
+    brave = os.environ.get("BRAVE_SEARCH_API_KEY")
+    failures = 0
     for entry in CONFIG.get("web_queries", []) or []:
         if isinstance(entry, str):
             q, loose, trusted = entry, False, False
@@ -390,28 +502,28 @@ def source_web_sweep() -> list[dict]:
             continue
         q = q.format(year=year, next_year=year + 1)
         try:
-            r = requests.post("https://html.duckduckgo.com/html/",
-                              data={"q": q}, headers=HEADERS, timeout=TIMEOUT)
-            r.raise_for_status()
-            soup = BeautifulSoup(r.text, "html.parser")
-            for a in soup.select("a.result__a")[:8]:
-                href = a.get("href", "")
-                if "duckduckgo.com/l/" in href:  # decode DDG redirect links
-                    qs = parse_qs(urlparse(href).query)
-                    href = (qs.get("uddg") or [""])[0]
-                if not href.startswith("http"):
-                    continue
-                title = a.get_text(" ", strip=True)
-                if not loose and not hit(title, EVENT_WORDS):
-                    continue
-                out.append({
-                    "title": title[:130], "url": href, "dates": "",
-                    "location": "", "themes": "", "trusted": trusted,
-                    "source": f"Web sweep: {q}",
-                })
+            results = _search_brave(q, brave) if brave else _search_ddg(q)
         except Exception as e:
             log(f"web[{q}]: {e}")
-        time.sleep(1.2)  # be gentle — DDG throttles rapid-fire posts
+            failures += 1
+            if not brave and failures >= 3 and not out:
+                log("web sweep: DuckDuckGo keeps failing — skipping the remaining queries")
+                break
+            continue
+        for title, href, snippet in results:
+            if not href.startswith("http"):
+                continue
+            if not loose and not hit(title, EVENT_WORDS):
+                continue
+            out.append({
+                "title": title[:130], "url": href, "dates": "",
+                "location": "", "themes": "",
+                # drop a leading publish date ("Mar 3, 2025 — ...") so it
+                # can't be mistaken for the event date
+                "context": _SNIPPET_DATE.sub("", snippet)[:200],
+                "trusted": trusted, "source": f"Web sweep: {q}",
+            })
+        time.sleep(1.2)  # be gentle — DDG throttles, Brave's free plan allows 1 req/s
     return out
 
 
@@ -455,12 +567,47 @@ def drop_past(events: list[dict]) -> list[dict]:
     return kept
 
 
+_PAGE_FIELDS = ("start", "end", "location", "country", "format", "organizer", "description")
+
+
+def enrich_from_pages(events: list[dict], catalog: dict[str, dict]) -> None:
+    """Fill dates / place / format / description from each event's own page
+    (schema.org JSON-LD). Results are remembered in the catalog, so a page is
+    re-fetched at most every `page_recheck_days`; API sources that already
+    deliver structured dates (Devpost, grand-challenge, Kaggle) are skipped."""
+    if not CONFIG.get("page_enrich", True):
+        return
+    budget = int(CONFIG.get("page_enrich_max", 60))
+    recheck = (dt.date.today() - dt.timedelta(days=int(CONFIG.get("page_recheck_days", 14)))).isoformat()
+    fetched = filled = 0
+    for ev in events:
+        rec = catalog.get(event_id(ev), {})
+        cached = rec.get("page") or {}
+        if rec.get("page_checked", "") < recheck and budget > 0 and not (
+                ev.get("start") and ev.get("location")):
+            budget -= 1
+            fetched += 1
+            cached = event_page.fetch(ev["url"], HEADERS)
+            rec_page_checked = dt.date.today().isoformat()
+            ev["_page"], ev["_page_checked"] = cached, rec_page_checked
+            if cached:
+                filled += 1
+            time.sleep(0.3)
+        for f in _PAGE_FIELDS:  # page data only fills gaps; it never overrides a source
+            if cached.get(f) and not ev.get(f):
+                ev[f] = cached[f]
+    if fetched:
+        log(f"event pages: fetched {fetched}, structured data on {filled}")
+
+
 def enrich(ev: dict) -> dict:
     year = dt.date.today().year
     if not (ev.get("start") or ev.get("end")):
         # structured `dates` field first (range-aware), prose only as fallback
         # (context often contains a registration deadline that would pollute it)
-        start, end = parse_date_range(str(ev.get("dates") or ""), default_year=year)
+        # no default year: a year-less "Jan 21 - 22" seen in December means
+        # next January, and parse_date_range rolls it forward only without one
+        start, end = parse_date_range(str(ev.get("dates") or ""))
         if not (start or end):
             start, end = dates_from_text(
                 f"{ev.get('context') or ''} {ev.get('title') or ''}", default_year=year)
@@ -470,6 +617,8 @@ def enrich(ev: dict) -> dict:
         ev["reg_deadline"] = _iso(find_reg_deadline(blob, default_year=year))
     if not ev.get("country"):
         ev["country"] = country_from_location(ev.get("location") or "")
+    ev["format"] = guess_format(ev)
+    ev["topics"] = tag_topics(ev)
     return ev
 
 
@@ -478,7 +627,8 @@ def enrich(ev: dict) -> dict:
 # --------------------------------------------------------------------------- #
 
 _CATALOG_FIELDS = ("title", "url", "dates", "location", "themes", "source",
-                   "start", "end", "reg_deadline", "country")
+                   "start", "end", "reg_deadline", "country", "format",
+                   "organizer", "description", "topics")
 
 
 def load_catalog() -> dict[str, dict]:
@@ -507,6 +657,19 @@ def update_catalog(catalog: dict[str, dict], events: list[dict]) -> None:
             if ev.get(f):  # never blank out known info with an empty re-scrape
                 rec[f] = ev[f]
         rec["last_seen"] = today
+        if "_page_checked" in ev:
+            rec["page_checked"] = ev["_page_checked"]
+            rec["page"] = ev.get("_page") or {}
+
+
+def clean_catalog(catalog: dict[str, dict]) -> None:
+    """Drop listicle / aggregator pages that older runs let into the catalog,
+    and re-tag topics + format so config edits apply to existing records."""
+    for eid in [k for k, r in catalog.items() if is_listing_page(r)]:
+        del catalog[eid]
+    for r in catalog.values():
+        r["topics"] = tag_topics(r)
+        r["format"] = guess_format(r) or r.get("format", "")
 
 
 def prune_catalog(catalog: dict[str, dict]) -> None:
@@ -521,16 +684,19 @@ def prune_catalog(catalog: dict[str, dict]) -> None:
 #  API docs: https://docs.claude.com/en/api/overview
 # --------------------------------------------------------------------------- #
 
-def llm_filter(events: list[dict]) -> list[dict]:
-    if not events or not CONFIG.get("llm_filter", True):
-        return events
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        return events
+def llm_filter(events: list[dict]) -> list[dict] | None:
+    """Return the subset of `events` Claude judges on-topic, or None when the
+    filter is off / unavailable / failed (caller then keeps everything)."""
+    if not events:
+        return []
+    if not CONFIG.get("llm_filter", True) or not os.environ.get("ANTHROPIC_API_KEY"):
+        return None
     try:
         import anthropic
 
         listing = "\n".join(
-            f"{i}: {e['title']} | {e.get('themes', '')} {e.get('context', '')} | {e['url']}"
+            f"{i}: {e['title']} | {e.get('themes', '')} "
+            f"{(e.get('context') or e.get('description') or '')[:200]} | {e['url']}"
             for i, e in enumerate(events)
         )
         prompt = (
@@ -560,17 +726,17 @@ def llm_filter(events: list[dict]) -> list[dict]:
         arrays = re.findall(r"\[\s*(?:\d[\d,\s]*)?\]", text)  # digits OR empty
         if not arrays:
             log("llm_filter: no parseable array in reply — keeping all (fail-open)")
-            return events
+            return None
         keep = set(json.loads(arrays[-1]))
         kept = [e for i, e in enumerate(events) if i in keep]
         if keep and not kept:  # indices given but none valid -> treat as parse fail
             log(f"llm_filter: indices {sorted(keep)} out of range — keeping all")
-            return events
+            return None
         log(f"llm_filter: {len(events)} -> {len(kept)}")
         return kept
     except Exception as e:
         log(f"llm_filter skipped: {e}")
-        return events
+        return None
 
 
 # --------------------------------------------------------------------------- #
@@ -676,18 +842,42 @@ def main() -> None:
         if not (e.get("url") and e.get("title")):
             continue
         key = norm_url(e["url"])
-        if is_bare_root(key):  # domain root (after stripping tracking params) —
-            continue           # an organizer/aggregator homepage, not an event
+        # A domain root from a web sweep / listing page is an organizer or
+        # aggregator homepage, not an event. NOT for structured sources: there
+        # the root IS the event (xyz.devpost.com/, xyz.grand-challenge.org/,
+        # MLH event sites) — filtering those silently dropped every Devpost
+        # and grand-challenge hit.
+        if is_bare_root(key) and not e.get("api"):
+            continue
         e["url"] = key  # store canonical form -> stable Notion upsert-by-Link
+        if is_listing_page(e):  # "Top 10 health hackathons" — not one event
+            continue
         uniq.setdefault(key, e)
 
-    enriched = [enrich(e) for e in uniq.values() if is_relevant(e)]
+    clean_catalog(catalog)
+    candidates = [e for e in uniq.values() if is_relevant(e)]
+    enrich_from_pages(candidates, catalog)
+    enriched = [enrich(e) for e in candidates]
     relevant = drop_past(enriched)  # for notifications: don't announce finished events
-    fresh = [e for e in relevant if event_id(e) not in seen]
+    fresh = [e for e in relevant if event_id(e) not in seen
+             and not catalog.get(event_id(e), {}).get("hidden")]
     log(f"{len(raw)} scraped -> {len(uniq)} unique -> "
         f"{len(enriched)} relevant -> {len(relevant)} current -> {len(fresh)} new")
 
-    shown = llm_filter(fresh)
+    # Claude screens the new finds, plus (once) any catalog record that was
+    # never screened — so off-topic leftovers also disappear from the website,
+    # /all and Notion, not just from the chat digest.
+    fresh_ids = {event_id(e) for e in fresh}
+    backlog = [r for eid, r in catalog.items()
+               if not r.get("screened") and not r.get("hidden") and eid not in fresh_ids]
+    to_screen = fresh + backlog[:max(0, 80 - len(fresh))]
+    verdict = llm_filter(to_screen)
+    if verdict is None:  # filter off or failed: keep everything, screen later
+        shown, screened, kept_ids = fresh, [], set()
+    else:
+        kept_ids = {event_id(e) for e in verdict}
+        shown = [e for e in fresh if event_id(e) in kept_ids]
+        screened = to_screen
 
     if DRY:
         print(build_digest(shown) if shown else "Nothing new today.")
@@ -700,6 +890,15 @@ def main() -> None:
     # Past instead of lingering "Upcoming" until prune. (Brand-new already-over
     # events aren't in `fresh`, so they're still never announced.)
     update_catalog(catalog, enriched)
+    today_iso = dt.date.today().isoformat()
+    for e in screened:
+        rec = catalog.get(event_id(e))
+        if rec is not None:
+            rec["screened"] = today_iso
+            if event_id(e) in kept_ids:
+                rec.pop("hidden", None)
+            else:
+                rec["hidden"] = "off-topic"
     prune_catalog(catalog)
     try:
         notion_sync.sync(list(catalog.values()))  # upserts; notion_hash skips no-ops
