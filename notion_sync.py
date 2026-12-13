@@ -12,7 +12,8 @@ Setup (one-time, ~3 minutes):
 This module creates any missing columns by itself on the first run:
   Name (title) | Registration (date) | Dates (date) | Country (select) |
   Link (url)   | Status (select)     | Source (select) | Location |
-  Dates (text) | Notes (yours — never written by the scout)
+  Dates (text) | Topics (multi-select) | Format (select) |
+  Notes (yours — never written by the scout)
 
 Only the columns above are ever written; add as many of your own columns
 (and hand-made rows) as you like — the sync will leave them alone.
@@ -45,6 +46,8 @@ REQUIRED_PROPS = {
     "Source": {"select": {}},
     "Location": {"rich_text": {}},
     "Dates (text)": {"rich_text": {}},
+    "Topics": {"multi_select": {}},
+    "Format": {"select": {}},
     "Notes": {"rich_text": {}},  # created for YOU — the scout never writes here
 }
 
@@ -93,8 +96,13 @@ def build_props(ev: dict, title_prop: str, today: dt.date) -> dict:
     props: dict = {
         title_prop: {"title": [{"text": {"content": (ev.get("title") or "Untitled")[:200]}}]},
         "Link": {"url": ev.get("url") or None},
-        "Status": {"select": {"name": _select_name(event_status(ev, today))}},
+        "Status": {"select": {"name": _select_name(
+            "Off-topic" if ev.get("hidden") else event_status(ev, today))}},
     }
+    if ev.get("topics"):
+        props["Topics"] = {"multi_select": [{"name": _select_name(t)} for t in ev["topics"]]}
+    if ev.get("format"):
+        props["Format"] = {"select": {"name": _select_name(ev["format"])}}
     if ev.get("start"):
         end = ev.get("end")
         props["Dates"] = {"date": {"start": ev["start"],

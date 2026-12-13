@@ -55,13 +55,17 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
         run: python agent.py
 
-      - name: Persist state (seen.json + events.json + latest digest)
+      - name: Build website (docs/)
+        run: python build_site.py
+
+      - name: Persist state (seen.json + events.json + latest digest + website)
         run: |
           git config user.name "hackathon-scout[bot]"
           git config user.email "actions@users.noreply.github.com"
-          for f in seen.json events.json latest_digest.md; do
+          for f in seen.json events.json latest_digest.md docs; do
             [ -e "$f" ] && git add "$f" || true  # skip only genuinely absent
           done                                   # files; real add errors still fail the step
           git diff --cached --quiet && echo "No state changes to persist." && exit 0

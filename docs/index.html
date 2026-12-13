@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health &amp; Bio Hackathons</title>
+<meta name="description" content="Upcoming hackathons, datathons and challenges in healthcare, bioinformatics, biotech and medtech.">
+<link rel="alternate" type="application/rss+xml" title="Health &amp; Bio Hackathons" href="feed.xml">
+<style>
+:root{--bg:#f6f8f7;--card:#fff;--ink:#16211d;--muted:#5d6b66;--line:#dfe6e3;
+--accent:#0f7b6c;--accent-soft:#e3f2ef;--warn:#a35a00;--warn-soft:#fdf1e1;--chip:#eef2f1}
+@media (prefers-color-scheme:dark){:root{--bg:#101614;--card:#18211e;--ink:#e6efeb;
+--muted:#97a8a2;--line:#2a3632;--accent:#4cc3ad;--accent-soft:#183a33;--warn:#f0a94a;
+--warn-soft:#3a2a12;--chip:#22302b}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:var(--bg);color:var(--ink)}
+a{color:inherit}
+header{padding:32px 20px 8px;max-width:1080px;margin:0 auto}
+h1{margin:0 0 4px;font-size:28px;letter-spacing:-.01em}
+.tagline{margin:0;color:var(--muted)}
+.stats{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;color:var(--muted);font-size:14px}
+.stats b{color:var(--ink);font-size:18px;margin-right:4px}
+.feeds{margin-left:auto;display:flex;gap:12px}
+.feeds a{color:var(--accent);text-decoration:none;font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:8px 20px 60px}
+.controls{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 0 10px;
+border-bottom:1px solid var(--line);margin-bottom:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input[type=search],select{font:inherit;padding:8px 10px;border:1px solid var(--line);
+border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=search]{flex:1 1 240px}
+label.check{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;
+padding:4px 11px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .n{opacity:.65;margin-left:4px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+margin:26px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+display:flex;gap:14px}
+.date{flex:0 0 52px;text-align:center;border-radius:8px;background:var(--accent-soft);
+color:var(--accent);padding:6px 0;height:fit-content}
+.date .m{font-size:12px;text-transform:uppercase;font-weight:700}
+.date .d{font-size:22px;font-weight:700;line-height:1.1}
+.date.tbd{background:var(--chip);color:var(--muted);font-size:12px;padding:12px 0}
+.body{min-width:0;flex:1}
+.title{font-weight:650;font-size:16px;text-decoration:none;display:block;overflow-wrap:anywhere}
+.title:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:13.5px;margin-top:2px}
+.desc{font-size:13.5px;margin:6px 0 0;color:var(--ink);opacity:.85;display:-webkit-box;
+-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-size:12px;background:var(--chip);border-radius:6px;padding:1px 7px;color:var(--muted)}
+.tag.fmt{background:var(--accent-soft);color:var(--accent)}
+.tag.dl{background:var(--warn-soft);color:var(--warn);font-weight:600}
+.tag.live{background:var(--accent);color:#fff}
+.actions{margin-top:8px;font-size:12.5px}
+.actions a{color:var(--muted)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{color:var(--muted);font-size:13px;max-width:1080px;margin:0 auto;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Health &amp; Bio Hackathons</h1>
+  <p class="tagline">Upcoming hackathons, datathons and challenges in healthcare, bioinformatics, biotech and medtech.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <div class="controls">
+    <div class="row">
+      <input type="search" id="q" placeholder="Search title, place, organizer…" aria-label="Search">
+      <select id="country" aria-label="Country"><option value="">All countries</option></select>
+      <select id="format" aria-label="Format"><option value="">Any format</option></select>
+      <select id="month" aria-label="Month"><option value="">Any month</option></select>
+      <label class="check"><input type="checkbox" id="dated"> Dated only</label>
+    </div>
+    <div class="chips" id="topics" role="group" aria-label="Topics"></div>
+  </div>
+  <div id="list"></div>
+</main>
+<footer>
+  Last updated 13 Dec 2026, 21:33 UTC. Collected daily from Devpost, grand-challenge.org, Kaggle, MLH,
+  health event listings and web searches, then screened for healthcare and life-science relevance.
+  Always check the organizer's page for final dates. Source:
+  <a href="https://github.com/pollysoma/hackathon-scout">hackathon-scout</a>.
+</footer>
+<script id="data" type="application/json">[]</script>
+<script>
+// "today" comes from the visitor's clock, so statuses stay right between rebuilds
+const TODAY = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const EVENTS = JSON.parse(document.getElementById('data').textContent)
+  .filter(e => !e.start || (e.end || e.start) >= TODAY)
+  .map(e => ({...e, status: e.start && e.start <= TODAY ? 'Ongoing' : e.status}));
+const $ = s => document.querySelector(s);
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const state = {topics: new Set()};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const d = iso => new Date(iso + 'T00:00:00');
+const fmtDay = iso => { const x = d(iso); return `${x.getDate()} ${MONTHS[x.getMonth()]}`; };
+function span(e) {
+  if (!e.start) return e.dates || 'Dates to be confirmed';
+  const s = d(e.start), en = d(e.end || e.start);
+  if (e.start === (e.end || e.start)) return `${fmtDay(e.start)} ${s.getFullYear()}`;
+  if (s.getFullYear() !== en.getFullYear()) return `${fmtDay(e.start)} ${s.getFullYear()} – ${fmtDay(e.end)} ${en.getFullYear()}`;
+  if (s.getMonth() === en.getMonth()) return `${s.getDate()}–${en.getDate()} ${MONTHS[s.getMonth()]} ${s.getFullYear()}`;
+  return `${fmtDay(e.start)} – ${fmtDay(e.end)} ${s.getFullYear()}`;
+}
+const monthKey = iso => iso.slice(0, 7);
+const monthLabel = k => `${MONTHS[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
+function daysUntil(iso) { return Math.round((d(iso) - d(TODAY)) / 864e5); }
+
+function count(key) {
+  const m = new Map();
+  for (const e of EVENTS) for (const v of [].concat(e[key] || [])) m.set(v, (m.get(v) || 0) + 1);
+  return [...m].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(b[0]));
+}
+function fillSelect(sel, pairs, label = v => v) {
+  for (const [v, n] of pairs) sel.insertAdjacentHTML('beforeend', `<option value="${esc(v)}">${esc(label(v))} (${n})</option>`);
+}
+fillSelect($('#country'), count('country'));
+fillSelect($('#format'), count('format'));
+const months = new Map();
+for (const e of EVENTS) if (e.start) months.set(monthKey(e.start), (months.get(monthKey(e.start)) || 0) + 1);
+fillSelect($('#month'), [...months].sort(), monthLabel);
+for (const [t, n] of count('topics')) {
+  const b = document.createElement('button');
+  b.className = 'chip'; b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+  b.innerHTML = `${esc(t)}<span class="n">${n}</span>`;
+  b.onclick = () => { state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
+    b.setAttribute('aria-pressed', state.topics.has(t)); render(); };
+  $('#topics').appendChild(b);
+}
+
+const dated = EVENTS.filter(e => e.start).length;
+const countries = new Set(EVENTS.map(e => e.country).filter(c => c && c !== 'Online')).size;
+const newWeek = EVENTS.filter(e => e.first_seen && daysUntil(e.first_seen) >= -7).length;
+$('#stats').innerHTML = `<span><b>${EVENTS.length}</b>upcoming</span><span><b>${dated}</b>with dates</span>` +
+  `<span><b>${countries}</b>countries</span><span><b>${newWeek}</b>new this week</span>` +
+  `<span class="feeds"><a href="events.ics">Calendar feed</a><a href="feed.xml">RSS</a><a href="events.json">JSON</a></span>`;
+
+function gcal(e) {
+  const end = d(e.end || e.start); end.setDate(end.getDate() + 1);
+  const f = x => x.toISOString().slice(0, 10).replace(/-/g, '');
+  const p = new URLSearchParams({action: 'TEMPLATE', text: e.title, dates: `${e.start.replace(/-/g, '')}/${f(end)}`,
+    details: e.url, location: e.location || ''});
+  return 'https://calendar.google.com/calendar/render?' + p;
+}
+function card(e) {
+  const dateBox = e.start
+    ? `<div class="date"><div class="m">${MONTHS[d(e.start).getMonth()]}</div><div class="d">${d(e.start).getDate()}</div></div>`
+    : `<div class="date tbd">TBC</div>`;
+  const place = e.location || e.country || '';
+  const tags = [];
+  if (e.status === 'Ongoing') tags.push('<span class="tag live">Happening now</span>');
+  if (e.reg_deadline && e.reg_deadline >= TODAY) {
+    const n = daysUntil(e.reg_deadline);
+    tags.push(`<span class="tag dl">Apply by ${fmtDay(e.reg_deadline)}${n <= 14 ? ` · ${n}d left` : ''}</span>`);
+  }
+  if (e.format) tags.push(`<span class="tag fmt">${esc(e.format)}</span>`);
+  for (const t of e.topics || []) tags.push(`<span class="tag">${esc(t)}</span>`);
+  return `<article class="card">${dateBox}<div class="body">
+    <a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>
+    <div class="meta">${esc(span(e))}${place ? ' · ' + esc(place) : ''}${e.organizer ? ' · by ' + esc(e.organizer) : ''}</div>
+    ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ''}
+    <div class="tags">${tags.join('')}</div>
+    <div class="actions">${e.start ? `<a href="${esc(gcal(e))}" target="_blank" rel="noopener">Add to Google Calendar</a> · ` : ''}via ${esc(e.source || 'web')}</div>
+  </div></article>`;
+}
+
+function render() {
+  const q = $('#q').value.trim().toLowerCase(), c = $('#country').value, f = $('#format').value,
+        m = $('#month').value, onlyDated = $('#dated').checked;
+  const shown = EVENTS.filter(e =>
+    (!q || [e.title, e.location, e.country, e.organizer, e.description, ...(e.topics || [])].join(' ').toLowerCase().includes(q)) &&
+    (!c || e.country === c) && (!f || e.format === f) && (!m || (e.start && monthKey(e.start) === m)) &&
+    (!onlyDated || e.start) && [...state.topics].every(t => (e.topics || []).includes(t)));
+  const groups = new Map();
+  for (const e of shown) {
+    const k = e.start ? (e.start < TODAY ? 'now' : monthKey(e.start)) : 'tbc';
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(e);
+  }
+  const order = [...groups.keys()].sort((a, b) => (a === 'now' ? -1 : b === 'now' ? 1 : a === 'tbc' ? 1 : b === 'tbc' ? -1 : a.localeCompare(b)));
+  $('#list').innerHTML = shown.length ? order.map(k =>
+    `<h2>${k === 'now' ? 'Happening now' : k === 'tbc' ? 'Dates to be confirmed' : monthLabel(k)} · ${groups.get(k).length}</h2>` +
+    `<div class="grid">${groups.get(k).map(card).join('')}</div>`).join('')
+    : `<p class="empty">${EVENTS.length ? 'No events match these filters.' : 'The list is being refreshed. Check back after the next daily scan.'}</p>`;
+  const p = new URLSearchParams();
+  if (q) p.set('q', q); if (c) p.set('country', c); if (f) p.set('format', f); if (m) p.set('month', m);
+  if (state.topics.size) p.set('topics', [...state.topics].join('|'));
+  history.replaceState(null, '', p.toString() ? '?' + p : location.pathname);
+}
+// restore filters from the URL, so a filtered view can be shared as a link
+const init = new URLSearchParams(location.search);
+$('#q').value = init.get('q') || '';
+for (const k of ['country', 'format', 'month']) if (init.get(k)) $('#' + k).value = init.get(k);
+for (const t of (init.get('topics') || '').split('|').filter(Boolean)) {
+  state.topics.add(t);
+  for (const b of document.querySelectorAll('.chip')) if (b.firstChild.textContent === t) b.setAttribute('aria-pressed', 'true');
+}
+for (const el of ['#q', '#country', '#format', '#month', '#dated']) $(el).addEventListener('input', render);
+render();
+</script>
+</body>
+</html>
