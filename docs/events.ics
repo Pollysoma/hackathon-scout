@@ -4,4 +4,323 @@ PRODID:-//hackathon-scout//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Health & Bio Hackathons
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c78f3d1a07914228@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20211223
+DTEND;VALUE=DATE:20280102
+SUMMARY:STOIC2021 - COVID-19 AI Challenge
+URL:https://stoic2021.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\, Clinical & medical AI\nhttps://stoic2
+ 021.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:8641feb31f1c22c6@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20610101
+SUMMARY:Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022
+URL:https://amos22.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://amos22.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:82274cf5ec2c0da6@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20230217
+DTEND;VALUE=DATE:20280317
+SUMMARY:Robust Non-rigid Registration Challenge for Expansion Microscopy
+URL:https://rnr-exm.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://rnr-exm.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:e65d585f650f43d2@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20230714
+DTEND;VALUE=DATE:20331016
+SUMMARY:Foundation Model Prompting for Medical Image Classification
+URL:https://medfm2023.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://medfm2023.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:0345dd507f0ecaff@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20230715
+DTEND;VALUE=DATE:20280921
+SUMMARY:SynthRAD2023
+URL:https://synthrad2023.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://synthrad2023.grand-challenge.o
+ rg
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc60ea499c1d13d@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20280101
+SUMMARY:SPIDER
+URL:https://spider.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://spider.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:6049f8031bbd9991@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20281001
+SUMMARY:ToothFairy2: Multi-Structure Segmentation in CBCT Volumes
+URL:https://toothfairy2.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://toothfairy2.grand-challenge.or
+ g
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:8aedb76a6d46c7c2@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20300402
+SUMMARY:PUMA: Panoptic segmentation of nUclei and tissue in MelanomA
+URL:https://puma.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://puma.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7af7d149e3ae8f@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20270414
+SUMMARY:PANTHER Challenge
+URL:https://panther.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://panther.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe736c95bb0f722@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20250531
+DTEND;VALUE=DATE:20300317
+SUMMARY:SynthRAD2025
+URL:https://synthrad2025.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://synthrad2025.grand-challenge.o
+ rg
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb958a83f32e1d5@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20250531
+DTEND;VALUE=DATE:20261231
+SUMMARY:TrackRad: Real-time tumor tracking for MRI-guided radiotherapy
+URL:https://trackrad2025.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://trackrad2025.grand-challenge.o
+ rg
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:b49a56ee09214cd0@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20310101
+SUMMARY:ToothFairy3: Multi-Class Segmentation in CBCT Volumes
+URL:https://toothfairy3.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://toothfairy3.grand-challenge.or
+ g
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba1ef008f247ef4@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20270101
+SUMMARY:Ischemic Stroke Lesion Segmentation Challenge 2024
+URL:https://isles-24.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://isles-24.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:06d6a745271a4025@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20270101
+SUMMARY:Lung Nodule Volumetry 2026 Challenge
+URL:https://lunovo26.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://lunovo26.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:401f3522f5c1a71b@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20261221
+SUMMARY:PRISMA Challenge
+URL:https://prisma24.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://prisma24.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:2f8abaca0b386398@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20270118
+SUMMARY:Light My Cells 2 : Transmitted Light to Fluorescence Challenge
+URL:https://lightmycells2.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://lightmycells2.grand-challenge.
+ org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:ddcf24adc5139e87@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20270101
+SUMMARY:TopBrain Segmentation Challenge Version 2
+URL:https://topbrain2026.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\, Neuroscience\nhttps://topbrain2026.gr
+ and-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:9385bb2d4fc63ccc@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270627
+SUMMARY:PhysTech 2027: Physical Activity and Technology Hack Day
+URL:https://phystech2027.devpost.com
+DESCRIPTION:We are back! Following PhysTech 2024 \, 2025 \, and 2026 \, we 
+ are excited to welcome you to the 2027 edition: PhysTech 2027. Website: ht
+ tps://binnovative-boston.github.io/phystech/ Discord: https://discord.gg/m
+ t4RVtcA7h Email: PhysTechHackathon@gmail.com LinkedIn: https://www.linkedi
+ n.com/groups/17...\nTopics: Health (general)\nhttps://phystech2027.devpost
+ .com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:7cdd15d3a1dc53f0@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20270216
+SUMMARY:Cone-beam CT reconstruction for radiation therapy challenge
+URL:https://cobra2026.grand-challenge.org
+DESCRIPTION:Topics: Medical imaging\nhttps://cobra2026.grand-challenge.org
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d00c72425a718a@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:GenomeX: Decoding the Blueprint of Life
+URL:https://genomex.devpost.com
+DESCRIPTION:About the Challenge Welcome to GenomeX 2026: Decoding the Bluep
+ rint of Life \, a hackathon dedicated to genetics\, genomics\, heredity\, 
+ and the molecular foundations of living organisms. GenomeX challenges stud
+ ents to explore the complexities of DNA\, investigate genetic phenomena\, 
+ and develop innova...\nTopics: Bioinformatics & genomics\, Drug discovery 
+ & pharma\nhttps://genomex.devpost.com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:7210be8dcf9d22b9@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hack4Service: AcessHack
+URL:https://hack4service-neurohack.devpost.com
+DESCRIPTION:About the Challenge Welcome to Hack4Service: AccessHack \, an i
+ nternational innovation competition challenging participants to use techno
+ logy\, creativity\, and problem-solving to break accessibility barriers an
+ d build a more inclusive society. Participants are invited to design and d
+ evelop an origi...\nTopics: Neuroscience\nhttps://hack4service-neurohack.d
+ evpost.com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:8aaba1fca49bb8b9@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261228
+SUMMARY:NeuroAI Hackathon
+URL:https://neuroai-hackathon.devpost.com
+DESCRIPTION:Welcome to the NeuroAI Hackathon! The NeuroAI Hackathon invites
+  high school students to explore the intersection of neuroscience and arti
+ ficial intelligence. Our mission is to encourage students to think creativ
+ ely\, explore interdisciplinary ideas\, and develop solutions that advance
+  our understan...\nTopics: Neuroscience\nhttps://neuroai-hackathon.devpost
+ .com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:42e2b7ea254194c9@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270107
+SUMMARY:CodeTheCure Winter Hackathon: Advancing the Future of Oncology
+URL:https://codethecure-winter-hackathon.devpost.com
+DESCRIPTION:About the challenge Welcome to the world's LARGEST winter cance
+ r hackathon ( all the prizes are CREDITS/SCHOLARSHIPS/RESOURCES\, not CASH
+ ) . CodeTheCure Winter Hackathon is an international hackathon that encour
+ ages high school students to use technology and creativity to develop solu
+ tions that im...\nTopics: Clinical & medical AI\nhttps://codethecure-winte
+ r-hackathon.devpost.com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:069a59f572ed6691@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270103
+SUMMARY:HackTheCure
+URL:https://hackthecure.devpost.com
+DESCRIPTION:About the challenge Pick one of six tracks and build something 
+ that could improve people’s health. Each track has two dedicated mentors
+  and its own prizes. Disease Detection & Prevention : catch illness earlie
+ r or stop it from spreading Health Education & Misinformation : help peopl
+ e find and tru...\nTopics: Health (general)\nhttps://hackthecure.devpost.c
+ om
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:455443dc0d37bfc1@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270118
+SUMMARY:FrostByte
+URL:https://frost-byte.devpost.com
+DESCRIPTION:About the challenge FROSTBYTE is a free\, two-week virtual heal
+ thcare AI hackathon for middle and high school students (grades 6–12). S
+ pend winter break building AI that helps patients\, caregivers and clinici
+ ans. $25 Top Referrer Bonus: Bring your friends! The participant who refer
+ s the most teamm...\nTopics: Digital health & health IT\nhttps://frost-byt
+ e.devpost.com
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:40e181d5284a8258@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:H.A.R.D. Hack 2027
+URL:https://h-a-r-d-hack-2027.devpost.com
+DESCRIPTION:Hard Hack is UC San Diego’s premier hardware-focused hackatho
+ n\, bringing together engineers\, developers\, and innovators to build tec
+ h for tomorrow. This year’s theme\, "Zombie Apocalypse" challenges parti
+ cipants to develop solutions for survival \, defense and reconstruction. W
+ hat makes Hard Hack s...\nTopics: Health (general)\nhttps://h-a-r-d-hack-2
+ 027.devpost.com
+LOCATION:University of California - Jacobs Hall
+END:VEVENT
+BEGIN:VEVENT
+UID:2f6fe0414025cfa4@hackathon-scout
+DTSTAMP:20261214T022435Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270407
+SUMMARY:N/A
+URL:https://ai-content-engine-hackathon.devpost.com
+DESCRIPTION:n/a\nTopics: Health (general)\nhttps://ai-content-engine-hackat
+ hon.devpost.com
+LOCATION:Online
+END:VEVENT
 END:VCALENDAR

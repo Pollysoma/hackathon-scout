@@ -1,11 +1,80 @@
 {
  "events": {
+  "0345dd507f0ecaff": {
+   "country": "Online",
+   "dates": "2023-07-15 - 2028-09-20",
+   "end": "2028-09-20",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "0345dd507f0ecaff",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2023-07-15",
+   "themes": "Publication, Speaking Engagement",
+   "title": "SynthRAD2023",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://synthrad2023.grand-challenge.org"
+  },
+  "069a59f572ed6691": {
+   "country": "Online",
+   "dates": "Dec 27, 2026 - Jan 02, 2027",
+   "description": "About the challenge Pick one of six tracks and build something that could improve people’s health. Each track has two dedicated mentors and its own prizes. Disease Detection & Prevention : catch illness earlier or stop it from spreading Health Education & Misinformation : help people find and tru...",
+   "end": "2027-01-02",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "069a59f572ed6691",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "HackTheCure",
+   "page": {
+    "description": "About the challenge Pick one of six tracks and build something that could improve people’s health. Each track has two dedicated mentors and its own prizes. Disease Detection & Prevention : catch illness earlier or stop it from spreading Health Education & Misinformation : help people find and tru...",
+    "end": "2027-01-02",
+    "format": "Online",
+    "location": "HackTheCure",
+    "organizer": "HackTheCure",
+    "start": "2026-12-27"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-12-27",
+   "themes": "Beginner Friendly, Health, Social Good",
+   "title": "HackTheCure",
+   "topics": [
+    "Health (general)"
+   ],
+   "url": "https://hackthecure.devpost.com"
+  },
+  "06d6a745271a4025": {
+   "country": "Online",
+   "dates": "2026-03-31 - 2026-12-31",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "06d6a745271a4025",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-03-31",
+   "title": "Lung Nodule Volumetry 2026 Challenge",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://lunovo26.grand-challenge.org"
+  },
   "1553ac99672c5669": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
    "format": "",
    "id": "1553ac99672c5669",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "Aclimakathon",
@@ -24,6 +93,23 @@
    ],
    "url": "https://ieeemalta.org/2026/08/17/digital-health-hackathon-2026"
   },
+  "1c7af7d149e3ae8f": {
+   "country": "Online",
+   "dates": "2025-04-30 - 2027-04-13",
+   "end": "2027-04-13",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "1c7af7d149e3ae8f",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2025-04-30",
+   "title": "PANTHER Challenge",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://panther.grand-challenge.org"
+  },
   "274455bc8bb282b6": {
    "first_seen": "2026-09-01",
    "format": "",
@@ -37,16 +123,67 @@
    "url": "https://adeline.co.uk/hackathon"
   },
   "29a0fbe910bc8303": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-11-29",
    "first_seen": "2026-11-12",
    "format": "",
    "id": "29a0fbe910bc8303",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2026-11-26",
    "title": "Fountain Hackathon 2026",
    "topics": [],
    "url": "https://allhackathons.com/hackathon/fountain-hackathon-2026"
+  },
+  "2f6fe0414025cfa4": {
+   "country": "Online",
+   "dates": "Feb 02 - Apr 06, 2027",
+   "description": "n/a",
+   "end": "2027-04-06",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "2f6fe0414025cfa4",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "NA",
+   "page": {
+    "description": "n/a",
+    "end": "2027-04-06",
+    "format": "Online",
+    "location": "N/A",
+    "organizer": "NA",
+    "start": "2027-02-02"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2027-02-02",
+   "themes": "Design, DevOps, Health",
+   "title": "N/A",
+   "topics": [
+    "Health (general)"
+   ],
+   "url": "https://ai-content-engine-hackathon.devpost.com"
+  },
+  "2f8abaca0b386398": {
+   "country": "Online",
+   "dates": "2026-09-20 - 2027-01-17",
+   "end": "2027-01-17",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "2f8abaca0b386398",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-09-20",
+   "title": "Light My Cells 2 : Transmitted Light to Fluorescence Challenge",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://lightmycells2.grand-challenge.org"
   },
   "31fd2755946320d8": {
    "first_seen": "2026-09-02",
@@ -96,6 +233,143 @@
    ],
    "url": "https://euromedinnovation.center/en/programs/digi-hackathon"
   },
+  "3ba1ef008f247ef4": {
+   "country": "Online",
+   "dates": "2026-03-30 - 2026-12-31",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "3ba1ef008f247ef4",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-03-30",
+   "title": "Ischemic Stroke Lesion Segmentation Challenge 2024",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://isles-24.grand-challenge.org"
+  },
+  "3bc60ea499c1d13d": {
+   "country": "Online",
+   "dates": "2023-07-26 - 2027-12-31",
+   "end": "2027-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "3bc60ea499c1d13d",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2023-07-26",
+   "title": "SPIDER",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://spider.grand-challenge.org"
+  },
+  "401f3522f5c1a71b": {
+   "country": "Online",
+   "dates": "2026-07-30 - 2026-12-20",
+   "end": "2026-12-20",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "401f3522f5c1a71b",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-07-30",
+   "title": "PRISMA Challenge",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://prisma24.grand-challenge.org"
+  },
+  "40e181d5284a8258": {
+   "dates": "Jan 30 - 31, 2027",
+   "description": "Hard Hack is UC San Diego’s premier hardware-focused hackathon, bringing together engineers, developers, and innovators to build tech for tomorrow. This year’s theme, \"Zombie Apocalypse\" challenges participants to develop solutions for survival , defense and reconstruction. What makes Hard Hack s...",
+   "end": "2027-01-31",
+   "first_seen": "2026-12-14",
+   "format": "In person",
+   "id": "40e181d5284a8258",
+   "last_seen": "2026-12-14",
+   "location": "University of California - Jacobs Hall",
+   "organizer": "HKN (Eta Kappa Nu)",
+   "page": {
+    "description": "Hard Hack is UC San Diego’s premier hardware-focused hackathon, bringing together engineers, developers, and innovators to build tech for tomorrow. This year’s theme, \"Zombie Apocalypse\" challenges participants to develop solutions for survival , defense and reconstruction. What makes Hard Hack s...",
+    "end": "2027-01-31",
+    "format": "In person",
+    "location": "San Diego",
+    "organizer": "HKN (Eta Kappa Nu)",
+    "start": "2027-01-30"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2027-01-30",
+   "themes": "Beginner Friendly, Education, Health",
+   "title": "H.A.R.D. Hack 2027",
+   "topics": [
+    "Health (general)"
+   ],
+   "url": "https://h-a-r-d-hack-2027.devpost.com"
+  },
+  "42e2b7ea254194c9": {
+   "country": "Online",
+   "dates": "Dec 19, 2026 - Jan 06, 2027",
+   "description": "About the challenge Welcome to the world's LARGEST winter cancer hackathon ( all the prizes are CREDITS/SCHOLARSHIPS/RESOURCES, not CASH) . CodeTheCure Winter Hackathon is an international hackathon that encourages high school students to use technology and creativity to develop solutions that im...",
+   "end": "2027-01-06",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "42e2b7ea254194c9",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "CodeTheCure",
+   "page": {
+    "description": "About the challenge Welcome to the world's LARGEST winter cancer hackathon ( all the prizes are CREDITS/SCHOLARSHIPS/RESOURCES, not CASH) . CodeTheCure Winter Hackathon is an international hackathon that encourages high school students to use technology and creativity to develop solutions that im...",
+    "end": "2027-01-06",
+    "format": "Online",
+    "location": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "organizer": "CodeTheCure",
+    "start": "2026-12-19"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-12-19",
+   "themes": "Education, Health, Beginner Friendly",
+   "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+   "topics": [
+    "Clinical & medical AI"
+   ],
+   "url": "https://codethecure-winter-hackathon.devpost.com"
+  },
+  "455443dc0d37bfc1": {
+   "country": "Online",
+   "dates": "Jan 02 - 17, 2027",
+   "description": "About the challenge FROSTBYTE is a free, two-week virtual healthcare AI hackathon for middle and high school students (grades 6–12). Spend winter break building AI that helps patients, caregivers and clinicians. $25 Top Referrer Bonus: Bring your friends! The participant who refers the most teamm...",
+   "end": "2027-01-17",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "455443dc0d37bfc1",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "FrostByte",
+   "page": {
+    "description": "About the challenge FROSTBYTE is a free, two-week virtual healthcare AI hackathon for middle and high school students (grades 6–12). Spend winter break building AI that helps patients, caregivers and clinicians. $25 Top Referrer Bonus: Bring your friends! The participant who refers the most teamm...",
+    "end": "2027-01-17",
+    "format": "Online",
+    "location": "FrostByte",
+    "organizer": "FrostByte",
+    "start": "2027-01-02"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2027-01-02",
+   "themes": "Health, Machine Learning/AI, Beginner Friendly",
+   "title": "FrostByte",
+   "topics": [
+    "Digital health & health IT"
+   ],
+   "url": "https://frost-byte.devpost.com"
+  },
   "45634c3afac94496": {
    "first_seen": "2026-09-12",
    "format": "",
@@ -132,17 +406,102 @@
    ],
    "url": "https://hackathon.cornell.edu/courses/health-hackathon-2026"
   },
+  "6049f8031bbd9991": {
+   "country": "Online",
+   "dates": "2024-06-30 - 2028-09-30",
+   "end": "2028-09-30",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "6049f8031bbd9991",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2024-06-30",
+   "title": "ToothFairy2: Multi-Structure Segmentation in CBCT Volumes",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://toothfairy2.grand-challenge.org"
+  },
+  "6fe736c95bb0f722": {
+   "country": "Online",
+   "dates": "2025-05-31 - 2030-03-16",
+   "end": "2030-03-16",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "6fe736c95bb0f722",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2025-05-31",
+   "title": "SynthRAD2025",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://synthrad2025.grand-challenge.org"
+  },
+  "7210be8dcf9d22b9": {
+   "country": "Online",
+   "dates": "Dec 07 - 18, 2026",
+   "description": "About the Challenge Welcome to Hack4Service: AccessHack , an international innovation competition challenging participants to use technology, creativity, and problem-solving to break accessibility barriers and build a more inclusive society. Participants are invited to design and develop an origi...",
+   "end": "2026-12-18",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "7210be8dcf9d22b9",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "Hack4Service",
+   "page": {
+    "description": "About the Challenge Welcome to Hack4Service: AccessHack , an international innovation competition challenging participants to use technology, creativity, and problem-solving to break accessibility barriers and build a more inclusive society. Participants are invited to design and develop an origi...",
+    "end": "2026-12-18",
+    "format": "Online",
+    "location": "Hack4Service: AcessHack",
+    "organizer": "Hack4Service",
+    "start": "2026-12-07"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-12-07",
+   "themes": "Design, Education, Health",
+   "title": "Hack4Service: AcessHack",
+   "topics": [
+    "Neuroscience"
+   ],
+   "url": "https://hack4service-neurohack.devpost.com"
+  },
   "7a25dd54d144231c": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-08-26",
    "first_seen": "2026-09-01",
    "format": "",
    "id": "7a25dd54d144231c",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2026-08-16",
    "title": "Batam Singapore Hackathon 2026",
    "topics": [],
    "url": "https://allhackathons.com/hackathon/batam-singapore-hackathon-2026"
+  },
+  "7cdd15d3a1dc53f0": {
+   "country": "Online",
+   "dates": "2026-11-30 - 2027-02-15",
+   "end": "2027-02-15",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "7cdd15d3a1dc53f0",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-11-30",
+   "title": "Cone-beam CT reconstruction for radiation therapy challenge",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://cobra2026.grand-challenge.org"
   },
   "800277b29f2cc59b": {
    "first_seen": "2026-09-01",
@@ -155,6 +514,42 @@
     "Health (general)"
    ],
    "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2026-building-high-value-health-systems-leveraging-ai"
+  },
+  "82274cf5ec2c0da6": {
+   "country": "Online",
+   "dates": "2023-02-17 - 2028-03-16",
+   "end": "2028-03-16",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "82274cf5ec2c0da6",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2023-02-17",
+   "themes": "Publication, Speaking Engagement",
+   "title": "Robust Non-rigid Registration Challenge for Expansion Microscopy",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://rnr-exm.grand-challenge.org"
+  },
+  "8641feb31f1c22c6": {
+   "country": "Online",
+   "dates": "2022-10-09 - 2060-12-31",
+   "end": "2060-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "8641feb31f1c22c6",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2022-10-09",
+   "themes": "Monetary, Publication, Speaking Engagement",
+   "title": "Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://amos22.grand-challenge.org"
   },
   "880fc58ee4b98cec": {
    "first_seen": "2026-09-01",
@@ -180,12 +575,92 @@
    ],
    "url": "https://digital-health-events.de/events/healthcare-hackathon-2026"
   },
+  "8aaba1fca49bb8b9": {
+   "country": "Online",
+   "dates": "Dec 13 - 27, 2026",
+   "description": "Welcome to the NeuroAI Hackathon! The NeuroAI Hackathon invites high school students to explore the intersection of neuroscience and artificial intelligence. Our mission is to encourage students to think creatively, explore interdisciplinary ideas, and develop solutions that advance our understan...",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "8aaba1fca49bb8b9",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "NeuroAI Initiative",
+   "page": {
+    "description": "Welcome to the NeuroAI Hackathon! The NeuroAI Hackathon invites high school students to explore the intersection of neuroscience and artificial intelligence. Our mission is to encourage students to think creatively, explore interdisciplinary ideas, and develop solutions that advance our understan...",
+    "end": "2026-12-27",
+    "format": "Online",
+    "location": "NeuroAI Hackathon",
+    "organizer": "NeuroAI Initiative",
+    "start": "2026-12-13"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-12-13",
+   "themes": "Machine Learning/AI, Mobile, Web",
+   "title": "NeuroAI Hackathon",
+   "topics": [
+    "Neuroscience"
+   ],
+   "url": "https://neuroai-hackathon.devpost.com"
+  },
+  "8aedb76a6d46c7c2": {
+   "country": "Online",
+   "dates": "2024-10-07 - 2030-04-01",
+   "end": "2030-04-01",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "8aedb76a6d46c7c2",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2024-10-07",
+   "title": "PUMA: Panoptic segmentation of nUclei and tissue in MelanomA",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://puma.grand-challenge.org"
+  },
+  "9385bb2d4fc63ccc": {
+   "country": "Online",
+   "dates": "Nov 04, 2026 - Jun 26, 2027",
+   "description": "We are back! Following PhysTech 2024 , 2025 , and 2026 , we are excited to welcome you to the 2027 edition: PhysTech 2027. Website: https://binnovative-boston.github.io/phystech/ Discord: https://discord.gg/mt4RVtcA7h Email: PhysTechHackathon@gmail.com LinkedIn: https://www.linkedin.com/groups/17...",
+   "end": "2027-06-26",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "9385bb2d4fc63ccc",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "Binnovative",
+   "page": {
+    "description": "We are back! Following PhysTech 2024 , 2025 , and 2026 , we are excited to welcome you to the 2027 edition: PhysTech 2027. Website: https://binnovative-boston.github.io/phystech/ Discord: https://discord.gg/mt4RVtcA7h Email: PhysTechHackathon@gmail.com LinkedIn: https://www.linkedin.com/groups/17...",
+    "end": "2027-06-26",
+    "format": "Online",
+    "location": "PhysTech 2027: Physical Activity and Technology Hack Day",
+    "organizer": "Binnovative",
+    "start": "2026-11-04"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-11-04",
+   "themes": "Beginner Friendly, Health, Open Ended",
+   "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+   "topics": [
+    "Health (general)"
+   ],
+   "url": "https://phystech2027.devpost.com"
+  },
   "a549939a07d0cba3": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-09-27",
    "first_seen": "2026-09-01",
    "format": "",
    "id": "a549939a07d0cba3",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-26",
    "title": "Xathon 2026 - Hackathon Weekend",
@@ -218,17 +693,74 @@
    ],
    "url": "https://eutopia.ubbcluj.ro/en/eutopia_health-hackathon-2026-in-lisbon"
   },
+  "b49a56ee09214cd0": {
+   "country": "Online",
+   "dates": "2025-06-30 - 2030-12-31",
+   "end": "2030-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "b49a56ee09214cd0",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2025-06-30",
+   "title": "ToothFairy3: Multi-Class Segmentation in CBCT Volumes",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://toothfairy3.grand-challenge.org"
+  },
+  "bdb958a83f32e1d5": {
+   "country": "Online",
+   "dates": "2025-05-31 - 2026-12-30",
+   "end": "2026-12-30",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "bdb958a83f32e1d5",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2025-05-31",
+   "title": "TrackRad: Real-time tumor tracking for MRI-guided radiotherapy",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://trackrad2025.grand-challenge.org"
+  },
   "c723c1cacd524e7c": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-09-25",
    "first_seen": "2026-09-01",
    "format": "",
    "id": "c723c1cacd524e7c",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2026-09-25",
    "title": "herHACK",
    "topics": [],
    "url": "https://allhackathons.com/hackathon/herhack"
+  },
+  "c78f3d1a07914228": {
+   "country": "Online",
+   "dates": "2021-12-23 - 2028-01-01",
+   "end": "2028-01-01",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "c78f3d1a07914228",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2021-12-23",
+   "title": "STOIC2021 - COVID-19 AI Challenge",
+   "topics": [
+    "Medical imaging",
+    "Clinical & medical AI"
+   ],
+   "url": "https://stoic2021.grand-challenge.org"
   },
   "cd34f640bffdd689": {
    "first_seen": "2026-09-04",
@@ -242,18 +774,114 @@
    ],
    "url": "https://koitafoundation.org/health-a-thon"
   },
+  "d06ae10f206631f9": {
+   "dates": "Jan 16 - 17, 2027",
+   "description": "Join us at the 12th iteration of nwHacks on January 16th - 17th 2027! Each year, nwHacks, the flagship event of nwPlus, brings hundreds of students to the University of British Columbia to create memories amongst a vibrant and inclusive community, attend workshops, learn from mentors, gain insigh...",
+   "end": "2027-01-17",
+   "first_seen": "2026-12-14",
+   "format": "In person",
+   "id": "d06ae10f206631f9",
+   "last_seen": "2026-12-14",
+   "location": "UBC LSI Life Sciences Institute",
+   "organizer": "nwPlus",
+   "page": {
+    "description": "Join us at the 12th iteration of nwHacks on January 16th - 17th 2027! Each year, nwHacks, the flagship event of nwPlus, brings hundreds of students to the University of British Columbia to create memories amongst a vibrant and inclusive community, attend workshops, learn from mentors, gain insigh...",
+    "end": "2027-01-17",
+    "format": "In person",
+    "location": "Vancouver",
+    "organizer": "nwPlus",
+    "start": "2027-01-16"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2027-01-16",
+   "themes": "Web, Open Ended, Social Good",
+   "title": "nwHacks 2027",
+   "url": "https://nwhacks-2027.devpost.com"
+  },
   "dbb68fab8666b55d": {
+   "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2027-03-14",
    "first_seen": "2026-11-29",
    "format": "",
    "id": "dbb68fab8666b55d",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "page": {
+    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
+   },
+   "page_checked": "2026-12-14",
    "source": "AllHackathons (health theme)",
    "start": "2027-03-13",
    "title": "SPIP Hack 2027: City of Tomorrow",
    "topics": [],
    "url": "https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow"
+  },
+  "ddcf24adc5139e87": {
+   "country": "Online",
+   "dates": "2026-09-20 - 2026-12-31",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "ddcf24adc5139e87",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2026-09-20",
+   "title": "TopBrain Segmentation Challenge Version 2",
+   "topics": [
+    "Medical imaging",
+    "Neuroscience"
+   ],
+   "url": "https://topbrain2026.grand-challenge.org"
+  },
+  "e65d585f650f43d2": {
+   "country": "Online",
+   "dates": "2023-07-14 - 2033-10-15",
+   "end": "2033-10-15",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "e65d585f650f43d2",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "source": "grand-challenge.org",
+   "start": "2023-07-14",
+   "themes": "Monetary, Publication, Speaking Engagement",
+   "title": "Foundation Model Prompting for Medical Image Classification",
+   "topics": [
+    "Medical imaging"
+   ],
+   "url": "https://medfm2023.grand-challenge.org"
+  },
+  "f1d00c72425a718a": {
+   "country": "Online",
+   "dates": "Dec 05 - 26, 2026",
+   "description": "About the Challenge Welcome to GenomeX 2026: Decoding the Blueprint of Life , a hackathon dedicated to genetics, genomics, heredity, and the molecular foundations of living organisms. GenomeX challenges students to explore the complexities of DNA, investigate genetic phenomena, and develop innova...",
+   "end": "2026-12-26",
+   "first_seen": "2026-12-14",
+   "format": "Online",
+   "id": "f1d00c72425a718a",
+   "last_seen": "2026-12-14",
+   "location": "Online",
+   "organizer": "GlobalInnovationLeague",
+   "page": {
+    "description": "About the Challenge Welcome to GenomeX 2026: Decoding the Blueprint of Life , a hackathon dedicated to genetics, genomics, heredity, and the molecular foundations of living organisms. GenomeX challenges students to explore the complexities of DNA, investigate genetic phenomena, and develop innova...",
+    "end": "2026-12-26",
+    "format": "Online",
+    "location": "GenomeX: Decoding the Blueprint of Life",
+    "organizer": "GlobalInnovationLeague",
+    "start": "2026-12-05"
+   },
+   "page_checked": "2026-12-14",
+   "source": "Devpost",
+   "start": "2026-12-05",
+   "themes": "AR/VR, Beginner Friendly, Education",
+   "title": "GenomeX: Decoding the Blueprint of Life",
+   "topics": [
+    "Bioinformatics & genomics",
+    "Drug discovery & pharma"
+   ],
+   "url": "https://genomex.devpost.com"
   }
  },
- "generated": "2026-12-13T21:30:56+00:00"
+ "generated": "2026-12-14T02:24:35+00:00"
 }

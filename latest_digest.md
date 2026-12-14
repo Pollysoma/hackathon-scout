@@ -1,6 +1,87 @@
-# 🩺 Hackathon Scout — 2026-12-13
+# 🩺 Hackathon Scout — 2026-12-14
 
-**1 new event(s) found.**
+**28 new event(s) found.**
+
+• Hack4Service: AcessHack
+  https://hack4service-neurohack.devpost.com
+
+• PhysTech 2027: Physical Activity and Technology Hack Day
+  https://phystech2027.devpost.com
+
+• NeuroAI Hackathon
+  https://neuroai-hackathon.devpost.com
+
+• nwHacks 2027
+  https://nwhacks-2027.devpost.com
+
+• HackTheCure
+  https://hackthecure.devpost.com
+
+• N/A
+  https://ai-content-engine-hackathon.devpost.com
+
+• CodeTheCure Winter Hackathon: Advancing the Future of Oncology
+  https://codethecure-winter-hackathon.devpost.com
+
+• FrostByte
+  https://frost-byte.devpost.com
+
+• GenomeX: Decoding the Blueprint of Life
+  https://genomex.devpost.com
+
+• STOIC2021 - COVID-19 AI Challenge
+  https://stoic2021.grand-challenge.org
+
+• SynthRAD2023
+  https://synthrad2023.grand-challenge.org
+
+• Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022
+  https://amos22.grand-challenge.org
+
+• Robust Non-rigid Registration Challenge for Expansion Microscopy
+  https://rnr-exm.grand-challenge.org
+
+• SPIDER
+  https://spider.grand-challenge.org
+
+• Foundation Model Prompting for Medical Image Classification
+  https://medfm2023.grand-challenge.org
+
+• Ischemic Stroke Lesion Segmentation Challenge 2024
+  https://isles-24.grand-challenge.org
+
+• ToothFairy2: Multi-Structure Segmentation in CBCT Volumes
+  https://toothfairy2.grand-challenge.org
+
+• SynthRAD2025
+  https://synthrad2025.grand-challenge.org
+
+• PRISMA Challenge
+  https://prisma24.grand-challenge.org
+
+• PUMA: Panoptic segmentation of nUclei and tissue in MelanomA
+  https://puma.grand-challenge.org
+
+• TrackRad: Real-time tumor tracking for MRI-guided radiotherapy
+  https://trackrad2025.grand-challenge.org
+
+• PANTHER Challenge
+  https://panther.grand-challenge.org
+
+• ToothFairy3: Multi-Class Segmentation in CBCT Volumes
+  https://toothfairy3.grand-challenge.org
+
+• Lung Nodule Volumetry 2026 Challenge
+  https://lunovo26.grand-challenge.org
+
+• TopBrain Segmentation Challenge Version 2
+  https://topbrain2026.grand-challenge.org
+
+• Cone-beam CT reconstruction for radiation therapy challenge
+  https://cobra2026.grand-challenge.org
+
+• Light My Cells 2 : Transmitted Light to Fluorescence Challenge
+  https://lightmycells2.grand-challenge.org
 
 • SPIP Hack 2027: City of Tomorrow
   https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow
