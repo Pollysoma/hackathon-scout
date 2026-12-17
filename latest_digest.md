@@ -1,9 +1,12 @@
-# 🩺 Hackathon Scout — 2026-12-16
+# 🩺 Hackathon Scout — 2026-12-17
 
-**28 new event(s) found.**
+**29 new event(s) found.**
 
 • Hack4Service: AcessHack
   https://hack4service-neurohack.devpost.com
+
+• U-Tec Hackathon Gamma
+  https://u-tec-hackathon-gamma.devpost.com
 
 • PhysTech 2027: Physical Activity and Technology Hack Day
   https://phystech2027.devpost.com

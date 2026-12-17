@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:24:35+00:00",
+ "generated": "2026-12-17T17:09:52+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -385,6 +385,23 @@
    "dates": "Dec 13 - 27, 2026",
    "source": "Devpost",
    "first_seen": "2026-12-14",
+   "status": "Ongoing"
+  },
+  {
+   "id": "41b95aac7d625ecd",
+   "title": "U-Tec Hackathon Gamma",
+   "url": "https://u-tec-hackathon-gamma.devpost.com",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "location": "Bharatpur-11, Chitwan",
+   "country": "Chitwan",
+   "format": "In person",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Dec 17 - 18, 2026",
+   "source": "Devpost",
+   "first_seen": "2026-12-17",
    "status": "Ongoing"
   },
   {
