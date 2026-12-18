@@ -1,4 +1,4 @@
-# 🩺 Hackathon Scout — 2026-12-17
+# 🩺 Hackathon Scout — 2026-12-18
 
 **29 new event(s) found.**
 
@@ -20,11 +20,11 @@
 • HackTheCure
   https://hackthecure.devpost.com
 
-• N/A
-  https://ai-content-engine-hackathon.devpost.com
-
 • CodeTheCure Winter Hackathon: Advancing the Future of Oncology
   https://codethecure-winter-hackathon.devpost.com
+
+• N/A
+  https://ai-content-engine-hackathon.devpost.com
 
 • FrostByte
   https://frost-byte.devpost.com

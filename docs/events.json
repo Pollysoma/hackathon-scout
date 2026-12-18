@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:09:52+00:00",
+ "generated": "2026-12-18T16:40:41+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -246,14 +246,14 @@
    "title": "PRISMA Challenge",
    "url": "https://prisma24.grand-challenge.org",
    "start": "2026-07-30",
-   "end": "2026-12-20",
+   "end": "2026-12-22",
    "location": "Online",
    "country": "Online",
    "format": "Online",
    "topics": [
     "Medical imaging"
    ],
-   "dates": "2026-07-30 - 2026-12-20",
+   "dates": "2026-07-30 - 2026-12-22",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
    "status": "Ongoing"
@@ -474,7 +474,7 @@
    ],
    "organizer": "HKN (Eta Kappa Nu)",
    "description": "Hard Hack is UC San Diego’s premier hardware-focused hackathon, bringing together engineers, developers, and innovators to build tech for tomorrow. This year’s theme, \"Zombie Apocalypse\" challenges participants to develop solutions for survival , defense and reconstruction. What makes Hard Hack s...",
-   "dates": "Jan 30 - 31, 2027",
+   "dates": "Jan 23 - 24, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-14",
    "status": "Upcoming"
