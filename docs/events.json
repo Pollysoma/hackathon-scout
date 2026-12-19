@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:18:38+00:00",
+ "generated": "2026-12-19T15:46:15+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -407,6 +407,23 @@
    "status": "Upcoming"
   },
   {
+   "id": "aa02cf97e6e7cbb8",
+   "title": "Steel City Codes Healthcare Hackathon",
+   "url": "https://scc-healthcare-hackathon.devpost.com",
+   "start": "2027-01-01",
+   "end": "2027-01-15",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Digital health & health IT"
+   ],
+   "dates": "Jan 01 - 15, 2027",
+   "source": "Devpost",
+   "first_seen": "2026-12-19",
+   "status": "Upcoming"
+  },
+  {
    "id": "455443dc0d37bfc1",
    "title": "FrostByte",
    "url": "https://frost-byte.devpost.com",
@@ -460,6 +477,23 @@
    "dates": "Feb 02 - Apr 06, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-14",
+   "status": "Upcoming"
+  },
+  {
+   "id": "1941916aa5983b0e",
+   "title": "MEGA Hackathon 2027",
+   "url": "https://megahackathon-27.devpost.com",
+   "start": "2027-02-14",
+   "end": "2027-02-21",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Feb 14 - 21, 2027",
+   "source": "Devpost",
+   "first_seen": "2026-12-19",
    "status": "Upcoming"
   }
  ]

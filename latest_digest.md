@@ -1,12 +1,9 @@
-# 🩺 Hackathon Scout — 2026-12-18
+# 🩺 Hackathon Scout — 2026-12-19
 
 **29 new event(s) found.**
 
-• Hack4Service: AcessHack
-  https://hack4service-neurohack.devpost.com
-
-• U-Tec Hackathon Gamma
-  https://u-tec-hackathon-gamma.devpost.com
+• CodeTheCure Winter Hackathon: Advancing the Future of Oncology
+  https://codethecure-winter-hackathon.devpost.com
 
 • PhysTech 2027: Physical Activity and Technology Hack Day
   https://phystech2027.devpost.com
@@ -20,14 +17,17 @@
 • HackTheCure
   https://hackthecure.devpost.com
 
-• CodeTheCure Winter Hackathon: Advancing the Future of Oncology
-  https://codethecure-winter-hackathon.devpost.com
-
 • N/A
   https://ai-content-engine-hackathon.devpost.com
 
 • FrostByte
   https://frost-byte.devpost.com
+
+• MEGA Hackathon 2027
+  https://megahackathon-27.devpost.com
+
+• Steel City Codes Healthcare Hackathon
+  https://scc-healthcare-hackathon.devpost.com
 
 • GenomeX: Decoding the Blueprint of Life
   https://genomex.devpost.com
