@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:40:41+00:00",
+ "generated": "2026-12-19T15:18:38+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -350,25 +350,6 @@
    "status": "Ongoing"
   },
   {
-   "id": "7210be8dcf9d22b9",
-   "title": "Hack4Service: AcessHack",
-   "url": "https://hack4service-neurohack.devpost.com",
-   "start": "2026-12-07",
-   "end": "2026-12-18",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Neuroscience"
-   ],
-   "organizer": "Hack4Service",
-   "description": "About the Challenge Welcome to Hack4Service: AccessHack , an international innovation competition challenging participants to use technology, creativity, and problem-solving to break accessibility barriers and build a more inclusive society. Participants are invited to design and develop an origi...",
-   "dates": "Dec 07 - 18, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-14",
-   "status": "Ongoing"
-  },
-  {
    "id": "8aaba1fca49bb8b9",
    "title": "NeuroAI Hackathon",
    "url": "https://neuroai-hackathon.devpost.com",
@@ -388,23 +369,6 @@
    "status": "Ongoing"
   },
   {
-   "id": "41b95aac7d625ecd",
-   "title": "U-Tec Hackathon Gamma",
-   "url": "https://u-tec-hackathon-gamma.devpost.com",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "location": "Bharatpur-11, Chitwan",
-   "country": "Chitwan",
-   "format": "In person",
-   "topics": [
-    "Health (general)"
-   ],
-   "dates": "Dec 17 - 18, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-17",
-   "status": "Ongoing"
-  },
-  {
    "id": "42e2b7ea254194c9",
    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
    "url": "https://codethecure-winter-hackathon.devpost.com",
@@ -421,7 +385,7 @@
    "dates": "Dec 19, 2026 - Jan 06, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-14",
-   "status": "Upcoming"
+   "status": "Ongoing"
   },
   {
    "id": "069a59f572ed6691",
