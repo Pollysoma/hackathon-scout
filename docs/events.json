@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:46:15+00:00",
+ "generated": "2026-12-20T16:01:27+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -494,6 +494,22 @@
    "dates": "Feb 14 - 21, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-19",
+   "status": "Upcoming"
+  },
+  {
+   "id": "d4e1f6149b7f447f",
+   "title": "Hack The Herd 2026-27",
+   "url": "https://hack-the-herd-2027.devpost.com",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "location": "Amherst College - Science Center",
+   "format": "In person",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Feb 20 - 21, 2027",
+   "source": "Devpost",
+   "first_seen": "2026-12-20",
    "status": "Upcoming"
   }
  ]

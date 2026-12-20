@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-12-19
+# 🩺 Hackathon Scout — 2026-12-20
 
-**29 new event(s) found.**
+**31 new event(s) found.**
 
 • CodeTheCure Winter Hackathon: Advancing the Future of Oncology
   https://codethecure-winter-hackathon.devpost.com
@@ -17,17 +17,20 @@
 • HackTheCure
   https://hackthecure.devpost.com
 
-• N/A
-  https://ai-content-engine-hackathon.devpost.com
-
 • FrostByte
   https://frost-byte.devpost.com
+
+• N/A
+  https://ai-content-engine-hackathon.devpost.com
 
 • MEGA Hackathon 2027
   https://megahackathon-27.devpost.com
 
 • Steel City Codes Healthcare Hackathon
   https://scc-healthcare-hackathon.devpost.com
+
+• Hack The Herd 2026-27
+  https://hack-the-herd-2027.devpost.com
 
 • GenomeX: Decoding the Blueprint of Life
   https://genomex.devpost.com
@@ -88,3 +91,6 @@
 
 • SPIP Hack 2027: City of Tomorrow
   https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow
+
+• NAYASA HackFest '26
+  https://allhackathons.com/hackathon/nayasa-hackfest-26
