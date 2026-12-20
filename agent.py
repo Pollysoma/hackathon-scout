@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Hackathon Scout — finds new healthcare / biotech / pharma hackathons and pings you.
+Hackathon Scout — finds healthcare / bioinformatics / biotech / medtech hackathons
+and publishes them (website via build_site.py, Notion, daily digest file).
 
 Sources (all best-effort; one failing never kills the run):
   1. Devpost's public JSON endpoint (unofficial, but stable for years)
@@ -14,20 +15,14 @@ Sources (all best-effort; one failing never kills the run):
 
 Pipeline:
   scrape -> normalize/dedupe -> keyword filter -> parse dates/deadline/country
-  -> update events.json catalog -> Notion sync -> drop already-seen ->
-  optional Claude relevance filter -> notify
-
-Chat messages carry name + link ONLY; all metadata lives in Notion / events.json.
-
-Channel routing (CHANNELS env, set by the workflow):
-  all       -> Telegram + Discord   (scheduled daily digest)
-  telegram  -> Telegram only        (/search-triggered runs)
+  -> drop already-seen -> optional Claude relevance filter
+  -> update events.json catalog -> Notion sync -> latest_digest.md
 
 State:
-  seen.json    — ids already notified (delete / reset to re-announce everything)
-  events.json  — the catalog that powers /all and the Notion sync
+  seen.json    — ids already reported in a digest (reset to re-report everything)
+  events.json  — the catalog that powers the website and the Notion sync
 
-Set SCOUT_DRY=1 for a test run that neither notifies nor writes state.
+Set SCOUT_DRY=1 for a test run that writes no state.
 """
 
 from __future__ import annotations
@@ -49,7 +44,7 @@ from bs4 import BeautifulSoup
 
 import event_page
 import notion_sync
-from parser import (chunks, country_from_location, dates_from_text,
+from parser import (country_from_location, dates_from_text,
                     find_reg_deadline, parse_date_range)
 
 ROOT = Path(__file__).resolve().parent
@@ -63,7 +58,6 @@ HEADERS = {  # browser-like — several sources 403 plain bot user-agents
 }
 TIMEOUT = 30
 DRY = os.environ.get("SCOUT_DRY") == "1"
-CHANNELS = os.environ.get("CHANNELS", "all").strip().lower()  # all | telegram
 
 CONFIG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
 KEYWORDS = [k.lower() for k in CONFIG.get("keywords", [])]
@@ -272,7 +266,7 @@ def source_grand_challenge() -> list[dict]:
                 end = (c.get("end_date") or "")[:10]
                 status = str(c.get("status") or "").lower()
                 # Deliberate source-level filter, independent of the
-                # drop_past_events config knob (which governs notifications):
+                # drop_past_events config knob (which governs the digest):
                 # the platform hosts ~15 years of completed challenges, and
                 # importing those would flood the catalog and Notion.
                 if end and end < today:
@@ -623,7 +617,7 @@ def enrich(ev: dict) -> dict:
 
 
 # --------------------------------------------------------------------------- #
-#  Catalog (events.json) — powers /all and the Notion sync
+#  Catalog (events.json) — powers the website and the Notion sync
 # --------------------------------------------------------------------------- #
 
 _CATALOG_FIELDS = ("title", "url", "dates", "location", "themes", "source",
@@ -740,7 +734,7 @@ def llm_filter(events: list[dict]) -> list[dict] | None:
 
 
 # --------------------------------------------------------------------------- #
-#  Digest + notifications — chat gets NAME + LINK only, the rest is in Notion
+#  Digest — name + link of each new find (saved to latest_digest.md)
 # --------------------------------------------------------------------------- #
 
 def build_lines(events: list[dict]) -> list[str]:
@@ -756,47 +750,6 @@ def build_digest(events: list[dict]) -> str:
     today = dt.date.today().isoformat()
     return "\n".join([f"# 🩺 Hackathon Scout — {today}", "",
                       f"**{len(events)} new event(s) found.**", ""] + build_lines(events))
-
-
-def notify_telegram(events: list[dict]) -> bool:
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not (token and chat):
-        return False
-    text = "\n".join([f"🩺 {len(events)} new health hackathon(s):", ""] + build_lines(events))
-    ok = True
-    for chunk in chunks(text, 3500):
-        try:
-            r = requests.post(
-                f"https://api.telegram.org/bot{token}/sendMessage",
-                data={"chat_id": chat, "text": chunk, "disable_web_page_preview": True},
-                timeout=TIMEOUT,
-            )
-            ok = ok and r.ok
-        except Exception as e:
-            log(f"telegram send failed: {e}")
-            ok = False
-    return ok
-
-
-def notify_discord(events: list[dict]) -> bool:
-    token, channel = os.environ.get("DISCORD_BOT_TOKEN"), os.environ.get("DISCORD_CHANNEL_ID")
-    if not (token and channel):
-        return False
-    text = "\n".join([f"🩺 {len(events)} new health hackathon(s):", ""] + build_lines(events))
-    ok = True
-    for chunk in chunks(text, 1900):  # Discord caps at 2000
-        try:
-            r = requests.post(
-                f"https://discord.com/api/v10/channels/{channel}/messages",
-                headers={"Authorization": f"Bot {token}"},
-                json={"content": chunk, "flags": 4},  # 4 = SUPPRESS_EMBEDS: no
-                timeout=TIMEOUT,                      # preview card per bare URL
-            )
-            ok = ok and r.ok
-        except Exception as e:
-            log(f"discord send failed: {e}")
-            ok = False
-    return ok
 
 
 # --------------------------------------------------------------------------- #
@@ -858,15 +811,15 @@ def main() -> None:
     candidates = [e for e in uniq.values() if is_relevant(e)]
     enrich_from_pages(candidates, catalog)
     enriched = [enrich(e) for e in candidates]
-    relevant = drop_past(enriched)  # for notifications: don't announce finished events
+    relevant = drop_past(enriched)  # for the digest: don't announce finished events
     fresh = [e for e in relevant if event_id(e) not in seen
              and not catalog.get(event_id(e), {}).get("hidden")]
     log(f"{len(raw)} scraped -> {len(uniq)} unique -> "
         f"{len(enriched)} relevant -> {len(relevant)} current -> {len(fresh)} new")
 
     # Claude screens the new finds, plus (once) any catalog record that was
-    # never screened — so off-topic leftovers also disappear from the website,
-    # /all and Notion, not just from the chat digest.
+    # never screened — so off-topic leftovers also disappear from the website
+    # and Notion, not just from the digest.
     fresh_ids = {event_id(e) for e in fresh}
     backlog = [r for eid, r in catalog.items()
                if not r.get("screened") and not r.get("hidden") and eid not in fresh_ids]
@@ -881,11 +834,10 @@ def main() -> None:
 
     if DRY:
         print(build_digest(shown) if shown else "Nothing new today.")
-        log("dry run: no notifications sent, no state written")
+        log("dry run: no state written")
         return
 
-    # Catalog + Notion first — even if chat delivery fails, /all and the Notion
-    # table stay complete. Update from `enriched` (pre-drop_past): a newly-parsed
+    # Update the catalog from `enriched` (pre-drop_past): a newly-parsed
     # past end date must reach an existing record so its Notion status flips to
     # Past instead of lingering "Upcoming" until prune. (Brand-new already-over
     # events aren't in `fresh`, so they're still never announced.)
@@ -906,44 +858,21 @@ def main() -> None:
         log(f"notion sync failed: {e}")
     save_catalog(catalog)  # after sync, so notion_hash values persist
 
-    delivered = True
     if shown:
         digest = build_digest(shown)
         DIGEST_FILE.write_text(digest, encoding="utf-8")
         print(digest)  # always in the Actions log
-        sent_tg = notify_telegram(shown)
-        sent_dc = notify_discord(shown) if CHANNELS == "all" else False
-        configured = bool(os.environ.get("TELEGRAM_BOT_TOKEN")) or (
-            CHANNELS == "all" and bool(os.environ.get("DISCORD_BOT_TOKEN")))
-        if not configured:
-            log(f"WARNING: no chat channel configured for CHANNELS={CHANNELS} — "
-                "new events go only to this log (check TELEGRAM_*/DISCORD_* secrets)")
-        # In CI, no configured channel means a broken deployment: leave events
-        # UNSEEN so they resend once secrets are fixed. Locally (seeding a fresh
-        # events.json) there's nothing to deliver to, so mark them seen.
-        in_ci = bool(os.environ.get("GITHUB_ACTIONS"))
-        delivered = (sent_tg or sent_dc) if configured else (not in_ci)
+    elif fresh:  # the LLM filter vetoed every new find — say so, don't
+        # pretend the scan was empty (they're marked seen; if the verdict
+        # looks wrong in the log, re-run with reset_seen)
+        log(f"llm_filter dropped all {len(fresh)} new event(s) as off-topic")
+        print(f"{len(fresh)} new find(s), all judged off-topic by the LLM filter.")
     else:
-        if fresh:  # the LLM filter vetoed every new find — say so, don't
-            # pretend the scan was empty (they're marked seen; if the verdict
-            # looks wrong in the log, re-run with reset_seen)
-            log(f"llm_filter dropped all {len(fresh)} new event(s) as off-topic")
-            print(f"{len(fresh)} new find(s), all judged off-topic by the LLM filter.")
-        else:
-            print("Nothing new today.")
+        print("Nothing new today.")
 
-    # Mark as seen only what was actually delivered (or needed no delivery):
-    # if every chat channel failed, the "shown" events stay unseen and are
-    # re-announced on the next run instead of being lost silently. Exclusion is
-    # by id, not object identity, so it survives llm_filter returning new dicts.
-    shown_ids = {event_id(e) for e in shown}
-    to_mark = fresh if delivered else [e for e in fresh if event_id(e) not in shown_ids]
-    if to_mark:
-        seen.update(event_id(e) for e in to_mark)
+    if fresh:
+        seen.update(event_id(e) for e in fresh)
         STATE_FILE.write_text(json.dumps(sorted(seen), indent=0), encoding="utf-8")
-    if not delivered:
-        log("all chat channels failed — new events NOT marked seen; will retry")
-
 
 if __name__ == "__main__":
     main()

@@ -8,11 +8,6 @@ on:
     - cron: "0 11 * * *"
   workflow_dispatch:
     inputs:
-      channels:
-        description: "Where to send new finds"
-        type: choice
-        options: [all, telegram]
-        default: all
       reset_seen:
         description: "Forget already-announced events (this run then re-sends everything it finds)"
         type: boolean
@@ -44,12 +39,7 @@ jobs:
 
       - name: Run scout
         env:
-          CHANNELS: ${{ inputs.channels || 'all' }}
           SCHEDULE_CRON: ${{ github.event.schedule }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
