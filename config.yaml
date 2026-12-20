@@ -250,14 +250,6 @@ drop_past_events: true
 past_grace_days: 1   # keep events that ended within this many days (timezones/multi-day)
 
 # ------------------------------------------------------------
-# Reminders — days before a date on which to ping you in chat.
-# DISABLED for now (per setup: chat gets new finds only, name + link;
-# deadlines live in the Notion table). Re-enable with e.g. [3] / [7].
-# ------------------------------------------------------------
-remind_days_before_deadline: []
-remind_days_before_start: []
-
-# ------------------------------------------------------------
 # Catalog housekeeping: drop events from events.json once they
 # ended more than N days ago (undated entries: last sighting).
 # ------------------------------------------------------------
