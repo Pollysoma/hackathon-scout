@@ -1,4 +1,4 @@
-# 🩺 Hackathon Scout — 2026-12-20
+# 🩺 Hackathon Scout — 2026-12-21
 
 **31 new event(s) found.**
 
@@ -10,6 +10,9 @@
 
 • NeuroAI Hackathon
   https://neuroai-hackathon.devpost.com
+
+• Health Hacks
+  https://medx-hacks.devpost.com
 
 • nwHacks 2027
   https://nwhacks-2027.devpost.com
@@ -28,9 +31,6 @@
 
 • Steel City Codes Healthcare Hackathon
   https://scc-healthcare-hackathon.devpost.com
-
-• Hack The Herd 2026-27
-  https://hack-the-herd-2027.devpost.com
 
 • GenomeX: Decoding the Blueprint of Life
   https://genomex.devpost.com

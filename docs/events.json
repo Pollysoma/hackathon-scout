@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:01:27+00:00",
+ "generated": "2026-12-21T20:08:54+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -510,6 +510,23 @@
    "dates": "Feb 20 - 21, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-20",
+   "status": "Upcoming"
+  },
+  {
+   "id": "b807803e46693e35",
+   "title": "Health Hacks",
+   "url": "https://medx-hacks.devpost.com",
+   "start": "2027-06-02",
+   "end": "2027-06-17",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Jun 02 - 17, 2027",
+   "source": "Devpost",
+   "first_seen": "2026-12-21",
    "status": "Upcoming"
   }
  ]

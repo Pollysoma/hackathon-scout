@@ -7,7 +7,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "0345dd507f0ecaff",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2023-07-15",
@@ -26,7 +26,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "069a59f572ed6691",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "HackTheCure",
    "page": {
@@ -54,7 +54,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "06d6a745271a4025",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-03-31",
@@ -70,7 +70,7 @@
    "first_seen": "2026-09-01",
    "format": "",
    "id": "1553ac99672c5669",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -100,7 +100,7 @@
    "first_seen": "2026-12-19",
    "format": "Online",
    "id": "1941916aa5983b0e",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "page": {},
    "page_checked": "2026-12-19",
@@ -120,7 +120,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "1c7af7d149e3ae8f",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2025-04-30",
@@ -134,8 +134,9 @@
    "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!",
    "end": "2026-12-27",
    "first_seen": "2026-12-20",
+   "format": "",
    "id": "22c0e87bb1da3b31",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -143,6 +144,7 @@
    "source": "AllHackathons (health theme)",
    "start": "2026-12-26",
    "title": "NAYASA HackFest '26",
+   "topics": [],
    "url": "https://allhackathons.com/hackathon/nayasa-hackfest-26"
   },
   "274455bc8bb282b6": {
@@ -163,7 +165,7 @@
    "first_seen": "2026-11-12",
    "format": "",
    "id": "29a0fbe910bc8303",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -182,7 +184,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "2f6fe0414025cfa4",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "NA",
    "page": {
@@ -210,7 +212,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "2f8abaca0b386398",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-09-20",
@@ -275,7 +277,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "3ba1ef008f247ef4",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-03-30",
@@ -292,7 +294,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "3bc60ea499c1d13d",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2023-07-26",
@@ -309,7 +311,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "401f3522f5c1a71b",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-07-30",
@@ -326,7 +328,7 @@
    "first_seen": "2026-12-14",
    "format": "In person",
    "id": "40e181d5284a8258",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "University of California - Jacobs Hall",
    "organizer": "HKN (Eta Kappa Nu)",
    "page": {
@@ -375,7 +377,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "42e2b7ea254194c9",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "CodeTheCure",
    "page": {
@@ -404,7 +406,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "455443dc0d37bfc1",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "FrostByte",
    "page": {
@@ -468,7 +470,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "6049f8031bbd9991",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2024-06-30",
@@ -485,7 +487,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "6fe736c95bb0f722",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2025-05-31",
@@ -530,7 +532,7 @@
    "first_seen": "2026-09-01",
    "format": "",
    "id": "7a25dd54d144231c",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -548,7 +550,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "7cdd15d3a1dc53f0",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-11-30",
@@ -577,7 +579,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "82274cf5ec2c0da6",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2023-02-17",
@@ -595,7 +597,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "8641feb31f1c22c6",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2022-10-09",
@@ -638,7 +640,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "8aaba1fca49bb8b9",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "NeuroAI Initiative",
    "page": {
@@ -666,7 +668,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "8aedb76a6d46c7c2",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2024-10-07",
@@ -684,7 +686,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "9385bb2d4fc63ccc",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "Binnovative",
    "page": {
@@ -711,7 +713,7 @@
    "first_seen": "2026-09-01",
    "format": "",
    "id": "a549939a07d0cba3",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -743,7 +745,7 @@
    "first_seen": "2026-12-19",
    "format": "Online",
    "id": "aa02cf97e6e7cbb8",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "page": {},
    "page_checked": "2026-12-19",
@@ -775,7 +777,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "b49a56ee09214cd0",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2025-06-30",
@@ -785,6 +787,26 @@
    ],
    "url": "https://toothfairy3.grand-challenge.org"
   },
+  "b807803e46693e35": {
+   "country": "Online",
+   "dates": "Jun 02 - 17, 2027",
+   "end": "2027-06-17",
+   "first_seen": "2026-12-21",
+   "format": "Online",
+   "id": "b807803e46693e35",
+   "last_seen": "2026-12-21",
+   "location": "Online",
+   "page": {},
+   "page_checked": "2026-12-21",
+   "source": "Devpost",
+   "start": "2027-06-02",
+   "themes": "Health, Machine Learning/AI, Web",
+   "title": "Health Hacks",
+   "topics": [
+    "Health (general)"
+   ],
+   "url": "https://medx-hacks.devpost.com"
+  },
   "bdb958a83f32e1d5": {
    "country": "Online",
    "dates": "2025-05-31 - 2026-12-30",
@@ -792,7 +814,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "bdb958a83f32e1d5",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2025-05-31",
@@ -808,7 +830,7 @@
    "first_seen": "2026-09-01",
    "format": "",
    "id": "c723c1cacd524e7c",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -826,7 +848,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "c78f3d1a07914228",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2021-12-23",
@@ -856,7 +878,7 @@
    "first_seen": "2026-12-14",
    "format": "In person",
    "id": "d06ae10f206631f9",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "UBC LSI Life Sciences Institute",
    "organizer": "nwPlus",
    "page": {
@@ -900,7 +922,7 @@
    "first_seen": "2026-11-29",
    "format": "",
    "id": "dbb68fab8666b55d",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "page": {
     "description": "Discover exciting hackathons tailored to your interests. Filter by category, stay updated, and enjoy a user-friendly platform. Join us today and fuel your passion for hackathons!"
    },
@@ -918,7 +940,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "ddcf24adc5139e87",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2026-09-20",
@@ -936,7 +958,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "e65d585f650f43d2",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "source": "grand-challenge.org",
    "start": "2023-07-14",
@@ -955,7 +977,7 @@
    "first_seen": "2026-12-14",
    "format": "Online",
    "id": "f1d00c72425a718a",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "location": "Online",
    "organizer": "GlobalInnovationLeague",
    "page": {
@@ -978,5 +1000,5 @@
    "url": "https://genomex.devpost.com"
   }
  },
- "generated": "2026-12-20T16:01:26+00:00"
+ "generated": "2026-12-21T20:08:54+00:00"
 }
