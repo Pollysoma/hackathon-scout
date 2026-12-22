@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:08:54+00:00",
+ "generated": "2026-12-22T17:55:01+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -229,14 +229,14 @@
    "title": "Lung Nodule Volumetry 2026 Challenge",
    "url": "https://lunovo26.grand-challenge.org",
    "start": "2026-03-31",
-   "end": "2026-12-31",
+   "end": "2027-01-31",
    "location": "Online",
    "country": "Online",
    "format": "Online",
    "topics": [
     "Medical imaging"
    ],
-   "dates": "2026-03-31 - 2026-12-31",
+   "dates": "2026-03-31 - 2027-01-31",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
    "status": "Ongoing"
@@ -330,6 +330,23 @@
    "status": "Ongoing"
   },
   {
+   "id": "9dfe3e8d240e0f00",
+   "title": "BioDiscovery: Exploring the Science of Life",
+   "url": "https://biodiscovery.devpost.com",
+   "start": "2026-12-05",
+   "end": "2026-12-26",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Dec 05 - 26, 2026",
+   "source": "Devpost",
+   "first_seen": "2026-12-22",
+   "status": "Ongoing"
+  },
+  {
    "id": "f1d00c72425a718a",
    "title": "GenomeX: Decoding the Blueprint of Life",
    "url": "https://genomex.devpost.com",
@@ -347,6 +364,23 @@
    "dates": "Dec 05 - 26, 2026",
    "source": "Devpost",
    "first_seen": "2026-12-14",
+   "status": "Ongoing"
+  },
+  {
+   "id": "57391b43c47a2feb",
+   "title": "NeuroQuest - Exploring the Science of the Mind",
+   "url": "https://neuro-quest.devpost.com",
+   "start": "2026-12-05",
+   "end": "2026-12-26",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Neuroscience"
+   ],
+   "dates": "Dec 05 - 26, 2026",
+   "source": "Devpost",
+   "first_seen": "2026-12-22",
    "status": "Ongoing"
   },
   {

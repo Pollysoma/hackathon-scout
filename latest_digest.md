@@ -1,6 +1,15 @@
-# 🩺 Hackathon Scout — 2026-12-21
+# 🩺 Hackathon Scout — 2026-12-22
 
 **31 new event(s) found.**
+
+• NeuroQuest - Exploring the Science of the Mind
+  https://neuro-quest.devpost.com
+
+• GenomeX: Decoding the Blueprint of Life
+  https://genomex.devpost.com
+
+• BioDiscovery: Exploring the Science of Life
+  https://biodiscovery.devpost.com
 
 • CodeTheCure Winter Hackathon: Advancing the Future of Oncology
   https://codethecure-winter-hackathon.devpost.com
@@ -25,15 +34,6 @@
 
 • N/A
   https://ai-content-engine-hackathon.devpost.com
-
-• MEGA Hackathon 2027
-  https://megahackathon-27.devpost.com
-
-• Steel City Codes Healthcare Hackathon
-  https://scc-healthcare-hackathon.devpost.com
-
-• GenomeX: Decoding the Blueprint of Life
-  https://genomex.devpost.com
 
 • STOIC2021 - COVID-19 AI Challenge
   https://stoic2021.grand-challenge.org
