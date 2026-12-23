@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:55:01+00:00",
+ "generated": "2026-12-23T16:58:52+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -237,23 +237,6 @@
     "Medical imaging"
    ],
    "dates": "2026-03-31 - 2027-01-31",
-   "source": "grand-challenge.org",
-   "first_seen": "2026-12-14",
-   "status": "Ongoing"
-  },
-  {
-   "id": "401f3522f5c1a71b",
-   "title": "PRISMA Challenge",
-   "url": "https://prisma24.grand-challenge.org",
-   "start": "2026-07-30",
-   "end": "2026-12-22",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Medical imaging"
-   ],
-   "dates": "2026-07-30 - 2026-12-22",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
    "status": "Ongoing"
