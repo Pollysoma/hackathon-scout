@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:58:52+00:00",
+ "generated": "2026-12-23T17:48:04+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -178,14 +178,14 @@
    "title": "TrackRad: Real-time tumor tracking for MRI-guided radiotherapy",
    "url": "https://trackrad2025.grand-challenge.org",
    "start": "2025-05-31",
-   "end": "2026-12-30",
+   "end": "2027-12-30",
    "location": "Online",
    "country": "Online",
    "format": "Online",
    "topics": [
     "Medical imaging"
    ],
-   "dates": "2025-05-31 - 2026-12-30",
+   "dates": "2025-05-31 - 2027-12-30",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
    "status": "Ongoing"
@@ -237,6 +237,23 @@
     "Medical imaging"
    ],
    "dates": "2026-03-31 - 2027-01-31",
+   "source": "grand-challenge.org",
+   "first_seen": "2026-12-14",
+   "status": "Ongoing"
+  },
+  {
+   "id": "401f3522f5c1a71b",
+   "title": "PRISMA Challenge",
+   "url": "https://prisma24.grand-challenge.org",
+   "start": "2026-07-30",
+   "end": "2027-01-04",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Medical imaging"
+   ],
+   "dates": "2026-07-30 - 2027-01-04",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
    "status": "Ongoing"
