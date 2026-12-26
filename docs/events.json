@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:48:04+00:00",
+ "generated": "2026-12-26T16:48:45+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -371,14 +371,14 @@
    "title": "NeuroQuest - Exploring the Science of the Mind",
    "url": "https://neuro-quest.devpost.com",
    "start": "2026-12-05",
-   "end": "2026-12-26",
+   "end": "2026-12-30",
    "location": "Online",
    "country": "Online",
    "format": "Online",
    "topics": [
     "Neuroscience"
    ],
-   "dates": "Dec 05 - 26, 2026",
+   "dates": "Dec 05 - 30, 2026",
    "source": "Devpost",
    "first_seen": "2026-12-22",
    "status": "Ongoing"
