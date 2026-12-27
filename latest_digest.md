@@ -1,12 +1,12 @@
-# 🩺 Hackathon Scout — 2026-12-26
+# 🩺 Hackathon Scout — 2026-12-27
 
-**30 new event(s) found.**
+**32 new event(s) found.**
+
+• HackTheCure
+  https://hackthecure.devpost.com
 
 • NeuroQuest - Exploring the Science of the Mind
   https://neuro-quest.devpost.com
-
-• BioDiscovery: Exploring the Science of Life
-  https://biodiscovery.devpost.com
 
 • CodeTheCure Winter Hackathon: Advancing the Future of Oncology
   https://codethecure-winter-hackathon.devpost.com
@@ -23,14 +23,20 @@
 • nwHacks 2027
   https://nwhacks-2027.devpost.com
 
-• HackTheCure
-  https://hackthecure.devpost.com
-
 • FrostByte
   https://frost-byte.devpost.com
 
 • N/A
   https://ai-content-engine-hackathon.devpost.com
+
+• MEGA Hackathon 2027
+  https://megahackathon-27.devpost.com
+
+• Steel City Codes Healthcare Hackathon
+  https://scc-healthcare-hackathon.devpost.com
+
+• Hack The Herd 2026-27
+  https://hack-the-herd-2027.devpost.com
 
 • STOIC2021 - COVID-19 AI Challenge
   https://stoic2021.grand-challenge.org
