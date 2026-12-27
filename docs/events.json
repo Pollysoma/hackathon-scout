@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:48:45+00:00",
+ "generated": "2026-12-27T16:45:42+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -330,43 +330,6 @@
    "status": "Ongoing"
   },
   {
-   "id": "9dfe3e8d240e0f00",
-   "title": "BioDiscovery: Exploring the Science of Life",
-   "url": "https://biodiscovery.devpost.com",
-   "start": "2026-12-05",
-   "end": "2026-12-26",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Health (general)"
-   ],
-   "dates": "Dec 05 - 26, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-22",
-   "status": "Ongoing"
-  },
-  {
-   "id": "f1d00c72425a718a",
-   "title": "GenomeX: Decoding the Blueprint of Life",
-   "url": "https://genomex.devpost.com",
-   "start": "2026-12-05",
-   "end": "2026-12-26",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Bioinformatics & genomics",
-    "Drug discovery & pharma"
-   ],
-   "organizer": "GlobalInnovationLeague",
-   "description": "About the Challenge Welcome to GenomeX 2026: Decoding the Blueprint of Life , a hackathon dedicated to genetics, genomics, heredity, and the molecular foundations of living organisms. GenomeX challenges students to explore the complexities of DNA, investigate genetic phenomena, and develop innova...",
-   "dates": "Dec 05 - 26, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-14",
-   "status": "Ongoing"
-  },
-  {
    "id": "57391b43c47a2feb",
    "title": "NeuroQuest - Exploring the Science of the Mind",
    "url": "https://neuro-quest.devpost.com",
@@ -438,7 +401,7 @@
    "dates": "Dec 27, 2026 - Jan 02, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-14",
-   "status": "Upcoming"
+   "status": "Ongoing"
   },
   {
    "id": "aa02cf97e6e7cbb8",
