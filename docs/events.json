@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:19:05+00:00",
+ "generated": "2026-12-28T20:31:59+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -344,25 +344,6 @@
    "dates": "Dec 05 - 30, 2026",
    "source": "Devpost",
    "first_seen": "2026-12-22",
-   "status": "Ongoing"
-  },
-  {
-   "id": "8aaba1fca49bb8b9",
-   "title": "NeuroAI Hackathon",
-   "url": "https://neuroai-hackathon.devpost.com",
-   "start": "2026-12-13",
-   "end": "2026-12-27",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Neuroscience"
-   ],
-   "organizer": "NeuroAI Initiative",
-   "description": "Welcome to the NeuroAI Hackathon! The NeuroAI Hackathon invites high school students to explore the intersection of neuroscience and artificial intelligence. Our mission is to encourage students to think creatively, explore interdisciplinary ideas, and develop solutions that advance our understan...",
-   "dates": "Dec 13 - 27, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-14",
    "status": "Ongoing"
   },
   {
