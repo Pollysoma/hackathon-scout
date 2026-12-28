@@ -1,6 +1,6 @@
-# 🩺 Hackathon Scout — 2026-12-27
+# 🩺 Hackathon Scout — 2026-12-28
 
-**32 new event(s) found.**
+**30 new event(s) found.**
 
 • HackTheCure
   https://hackthecure.devpost.com
@@ -13,9 +13,6 @@
 
 • PhysTech 2027: Physical Activity and Technology Hack Day
   https://phystech2027.devpost.com
-
-• NeuroAI Hackathon
-  https://neuroai-hackathon.devpost.com
 
 • Health Hacks
   https://medx-hacks.devpost.com
@@ -94,6 +91,3 @@
 
 • SPIP Hack 2027: City of Tomorrow
   https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow
-
-• NAYASA HackFest '26
-  https://allhackathons.com/hackathon/nayasa-hackfest-26
