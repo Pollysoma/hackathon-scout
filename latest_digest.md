@@ -1,4 +1,4 @@
-# 🩺 Hackathon Scout — 2026-12-28
+# 🩺 Hackathon Scout — 2026-12-29
 
 **30 new event(s) found.**
 
@@ -13,6 +13,9 @@
 
 • PhysTech 2027: Physical Activity and Technology Hack Day
   https://phystech2027.devpost.com
+
+• BeyondTomorrow Summit
+  https://beyondtomorrow-summit.devpost.com
 
 • Health Hacks
   https://medx-hacks.devpost.com
@@ -31,9 +34,6 @@
 
 • Steel City Codes Healthcare Hackathon
   https://scc-healthcare-hackathon.devpost.com
-
-• Hack The Herd 2026-27
-  https://hack-the-herd-2027.devpost.com
 
 • STOIC2021 - COVID-19 AI Challenge
   https://stoic2021.grand-challenge.org

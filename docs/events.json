@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:31:59+00:00",
+ "generated": "2026-12-29T18:41:12+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -370,7 +370,7 @@
    "title": "HackTheCure",
    "url": "https://hackthecure.devpost.com",
    "start": "2026-12-27",
-   "end": "2027-01-02",
+   "end": "2027-01-03",
    "location": "Online",
    "country": "Online",
    "format": "Online",
@@ -382,6 +382,23 @@
    "dates": "Dec 27, 2026 - Jan 03, 2027",
    "source": "Devpost",
    "first_seen": "2026-12-14",
+   "status": "Ongoing"
+  },
+  {
+   "id": "f26c611ff58cac25",
+   "title": "BeyondTomorrow Summit",
+   "url": "https://beyondtomorrow-summit.devpost.com",
+   "start": "2026-12-29",
+   "end": "2027-01-03",
+   "location": "Online",
+   "country": "Online",
+   "format": "Online",
+   "topics": [
+    "Health (general)"
+   ],
+   "dates": "Dec 29, 2026 - Jan 03, 2027",
+   "source": "Devpost",
+   "first_seen": "2026-12-29",
    "status": "Ongoing"
   },
   {
@@ -411,7 +428,7 @@
    "country": "Online",
    "format": "Online",
    "topics": [
-    "Digital health & health IT"
+    "Health (general)"
    ],
    "organizer": "FrostByte",
    "description": "About the challenge FROSTBYTE is a free, two-week virtual healthcare AI hackathon for middle and high school students (grades 6–12). Spend winter break building AI that helps patients, caregivers and clinicians. $25 Top Referrer Bonus: Bring your friends! The participant who refers the most teamm...",
@@ -424,8 +441,8 @@
    "id": "40e181d5284a8258",
    "title": "H.A.R.D. Hack 2027",
    "url": "https://h-a-r-d-hack-2027.devpost.com",
-   "start": "2027-01-30",
-   "end": "2027-01-31",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
    "location": "University of California - Jacobs Hall",
    "format": "In person",
    "topics": [
