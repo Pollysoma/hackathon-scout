@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:41:12+00:00",
+ "generated": "2026-12-31T17:39:51+00:00",
  "site_version": "0ea2086a89cb",
  "events": [
   {
@@ -327,23 +327,6 @@
    "dates": "2026-11-30 - 2027-02-15",
    "source": "grand-challenge.org",
    "first_seen": "2026-12-14",
-   "status": "Ongoing"
-  },
-  {
-   "id": "57391b43c47a2feb",
-   "title": "NeuroQuest - Exploring the Science of the Mind",
-   "url": "https://neuro-quest.devpost.com",
-   "start": "2026-12-05",
-   "end": "2026-12-30",
-   "location": "Online",
-   "country": "Online",
-   "format": "Online",
-   "topics": [
-    "Neuroscience"
-   ],
-   "dates": "Dec 05 - 30, 2026",
-   "source": "Devpost",
-   "first_seen": "2026-12-22",
    "status": "Ongoing"
   },
   {
