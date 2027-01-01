@@ -1,18 +1,21 @@
-# 🩺 Hackathon Scout — 2026-12-31
+# 🩺 Hackathon Scout — 2027-01-01
 
-**29 new event(s) found.**
+**30 new event(s) found.**
 
 • HackTheCure
   https://hackthecure.devpost.com
 
-• CodeTheCure Winter Hackathon: Advancing the Future of Oncology
-  https://codethecure-winter-hackathon.devpost.com
-
 • BeyondTomorrow Summit
   https://beyondtomorrow-summit.devpost.com
 
+• CodeTheCure Winter Hackathon: Advancing the Future of Oncology
+  https://codethecure-winter-hackathon.devpost.com
+
 • PhysTech 2027: Physical Activity and Technology Hack Day
   https://phystech2027.devpost.com
+
+• Steel City Codes Healthcare Hackathon
+  https://scc-healthcare-hackathon.devpost.com
 
 • Health Hacks
   https://medx-hacks.devpost.com
@@ -28,9 +31,6 @@
 
 • MEGA Hackathon 2027
   https://megahackathon-27.devpost.com
-
-• Steel City Codes Healthcare Hackathon
-  https://scc-healthcare-hackathon.devpost.com
 
 • STOIC2021 - COVID-19 AI Challenge
   https://stoic2021.grand-challenge.org
@@ -49,9 +49,6 @@
 
 • Foundation Model Prompting for Medical Image Classification
   https://medfm2023.grand-challenge.org
-
-• Ischemic Stroke Lesion Segmentation Challenge 2024
-  https://isles-24.grand-challenge.org
 
 • ToothFairy2: Multi-Structure Segmentation in CBCT Volumes
   https://toothfairy2.grand-challenge.org
@@ -77,14 +74,20 @@
 • Lung Nodule Volumetry 2026 Challenge
   https://lunovo26.grand-challenge.org
 
-• TopBrain Segmentation Challenge Version 2
-  https://topbrain2026.grand-challenge.org
-
 • Cone-beam CT reconstruction for radiation therapy challenge
   https://cobra2026.grand-challenge.org
 
 • Light My Cells 2 : Transmitted Light to Fluorescence Challenge
   https://lightmycells2.grand-challenge.org
 
+• The MouldMen
+  https://allhackathons.com/hackathon/the-mouldmen
+
 • SPIP Hack 2027: City of Tomorrow
   https://allhackathons.com/hackathon/spip-hack-2027-city-of-tomorrow
+
+• NAYASA HackFest '26
+  https://allhackathons.com/hackathon/nayasa-hackfest-26
+
+• Fountain Hackathon 2026
+  https://allhackathons.com/hackathon/fountain-hackathon-2026
